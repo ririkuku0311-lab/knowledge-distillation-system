@@ -1,0 +1,2730 @@
+[
+  {
+    "id": "P01",
+    "label": "布鲁内莱斯基",
+    "label_orig": "Filippo Brunelleschi",
+    "type": "PER",
+    "period": "P1",
+    "desc": "佛罗伦萨穹顶建造者，透视实验的传说性起点。",
+    "sources": [
+      "S020",
+      "S016"
+    ]
+  },
+  {
+    "id": "P02",
+    "label": "阿尔伯蒂",
+    "label_orig": "Leon Battista Alberti",
+    "type": "PER",
+    "period": "P1",
+    "desc": "《论绘画》确立「视觉金字塔」与画布截面的透视定义。",
+    "sources": [
+      "S001",
+      "S002"
+    ]
+  },
+  {
+    "id": "P03",
+    "label": "皮耶罗·德拉·弗兰切斯卡",
+    "label_orig": "Piero della Francesca",
+    "type": "PER",
+    "period": "P1",
+    "desc": "将透视彻底数学化，著《绘画透视论》。",
+    "sources": [
+      "S003"
+    ]
+  },
+  {
+    "id": "P04",
+    "label": "菲拉雷特",
+    "label_orig": "Filarete",
+    "type": "PER",
+    "period": "P1",
+    "desc": "以透视描绘理想城市 Sforzinda。",
+    "sources": [
+      "S004"
+    ]
+  },
+  {
+    "id": "P05",
+    "label": "让·佩勒兰（维阿托）",
+    "label_orig": "Jean Pélerin Viator",
+    "type": "PER",
+    "period": "P1",
+    "desc": "首创「距离点」作图法的印刷传播者。",
+    "sources": [
+      "S005"
+    ]
+  },
+  {
+    "id": "P06",
+    "label": "丢勒",
+    "label_orig": "Albrecht Dürer",
+    "type": "PER",
+    "period": "P1",
+    "desc": "以木刻呈现透视器械与测量法，图学的大众化。",
+    "sources": [
+      "S006"
+    ]
+  },
+  {
+    "id": "P07",
+    "label": "塞利奥",
+    "label_orig": "Sebastiano Serlio",
+    "type": "PER",
+    "period": "P1",
+    "desc": "舞台透视与建筑图版的印刷标准化。",
+    "sources": [
+      "S007"
+    ]
+  },
+  {
+    "id": "P08",
+    "label": "巴尔巴罗",
+    "label_orig": "Daniele Barbaro",
+    "type": "PER",
+    "period": "P1",
+    "desc": "融合维特鲁威与皮耶罗，推广透视机。",
+    "sources": [
+      "S008"
+    ]
+  },
+  {
+    "id": "P09",
+    "label": "维尼奥拉",
+    "label_orig": "Jacopo Barozzi da Vignola",
+    "type": "PER",
+    "period": "P1",
+    "desc": "《二规则》确立两点透视的规范教学。",
+    "sources": [
+      "S009"
+    ]
+  },
+  {
+    "id": "P10",
+    "label": "达尼·达蒂",
+    "label_orig": "Ignazio Danti",
+    "type": "PER",
+    "period": "P1",
+    "desc": "维尼奥拉著作的编注者，将透视与地理测绘勾连。",
+    "sources": [
+      "S009"
+    ]
+  },
+  {
+    "id": "P11",
+    "label": "洛马佐",
+    "label_orig": "Giovanni Paolo Lomazzo",
+    "type": "PER",
+    "period": "P1",
+    "desc": "把透视纳入绘画七部分的美学体系。",
+    "sources": [
+      "S010"
+    ]
+  },
+  {
+    "id": "P12",
+    "label": "圭多巴尔多",
+    "label_orig": "Guidobaldo del Monte",
+    "type": "PER",
+    "period": "P2",
+    "desc": "透视的严格数学化，影响开普勒与伽利略。",
+    "sources": [
+      "S011"
+    ]
+  },
+  {
+    "id": "P13",
+    "label": "西蒙·斯蒂文",
+    "label_orig": "Simon Stevin",
+    "type": "PER",
+    "period": "P2",
+    "desc": "荷兰语透视系统化，透视尺的数学说明。",
+    "sources": [
+      "S012"
+    ]
+  },
+  {
+    "id": "P14",
+    "label": "契戈利",
+    "label_orig": "Ludovico Cigoli",
+    "type": "PER",
+    "period": "P2",
+    "desc": "将经验观察引入透视教学的画家—建筑师。",
+    "sources": [
+      "S013"
+    ]
+  },
+  {
+    "id": "P15",
+    "label": "德萨格",
+    "label_orig": "Girard Desargues",
+    "type": "PER",
+    "period": "P2",
+    "desc": "射影几何奠基者，透视还原的理论转折。",
+    "sources": [
+      "S014",
+      "S018"
+    ]
+  },
+  {
+    "id": "P16",
+    "label": "笛卡尔",
+    "label_orig": "René Descartes",
+    "type": "PER",
+    "period": "P2",
+    "desc": "作图（constructio）精确性观念的重构者。",
+    "sources": [
+      "S015"
+    ]
+  },
+  {
+    "id": "P17",
+    "label": "列奥纳多·达·芬奇",
+    "label_orig": "Leonardo da Vinci",
+    "type": "PER",
+    "period": "P2",
+    "desc": "大气透视与「绘画是一门科学」的论证者。",
+    "sources": [
+      "S027"
+    ]
+  },
+  {
+    "id": "P18",
+    "label": "波佐",
+    "label_orig": "Andrea Pozzo",
+    "type": "PER",
+    "period": "P2",
+    "desc": "《画家与建筑家的透视》图版跨文化传播（含中国脉络）。",
+    "sources": [
+      "S019"
+    ]
+  },
+  {
+    "id": "P19",
+    "label": "斯格里利",
+    "label_orig": "Bernardo Sansone Sgrilli",
+    "type": "PER",
+    "period": "P3",
+    "desc": "圣母百花教堂测绘图版的著录者。",
+    "sources": [
+      "S020"
+    ]
+  },
+  {
+    "id": "P20",
+    "label": "扎诺蒂",
+    "label_orig": "Eustachio Zanotti",
+    "type": "PER",
+    "period": "P3",
+    "desc": "博洛尼亚学院透视教学的总结者。",
+    "sources": [
+      "S021"
+    ]
+  },
+  {
+    "id": "P21",
+    "label": "莱雷斯",
+    "label_orig": "Gérard de Lairesse",
+    "type": "PER",
+    "period": "P3",
+    "desc": "荷兰—法国学院透视教学的桥接者。",
+    "sources": [
+      "S022"
+    ]
+  },
+  {
+    "id": "P22",
+    "label": "钱伯斯",
+    "label_orig": "Ephraim Chambers",
+    "type": "PER",
+    "period": "P3",
+    "desc": "以词典化方式将「Perspective」术语定型。",
+    "sources": [
+      "S023"
+    ]
+  },
+  {
+    "id": "P23",
+    "label": "狄德罗",
+    "label_orig": "Denis Diderot",
+    "type": "PER",
+    "period": "P3",
+    "desc": "《百科全书》图版卷主编，工艺图解范式确立者。",
+    "sources": [
+      "S024"
+    ]
+  },
+  {
+    "id": "P24",
+    "label": "达朗贝尔",
+    "label_orig": "Jean le Rond d'Alembert",
+    "type": "PER",
+    "period": "P3",
+    "desc": "《百科全书》知识分类树的设计者。",
+    "sources": [
+      "S024"
+    ]
+  },
+  {
+    "id": "P25",
+    "label": "蒙日",
+    "label_orig": "Gaspard Monge",
+    "type": "PER",
+    "period": "P4",
+    "desc": "画法几何创立者，《画法几何》1799年刊行。",
+    "sources": [
+      "S025",
+      "S067",
+      "S068"
+    ]
+  },
+  {
+    "id": "P26",
+    "label": "普德拉",
+    "label_orig": "Noël Germinal Poudra",
+    "type": "PER",
+    "period": "P5",
+    "desc": "《古今透视史》作者，透视史学的开端。",
+    "sources": [
+      "S025"
+    ]
+  },
+  {
+    "id": "P27",
+    "label": "豪克",
+    "label_orig": "Guido Hauck",
+    "type": "PER",
+    "period": "P5",
+    "desc": "主观透视与古典建筑视觉矫正研究。",
+    "sources": [
+      "S026"
+    ]
+  },
+  {
+    "id": "P28",
+    "label": "理查德·泰勒",
+    "label_orig": "Richard Taylor",
+    "type": "PER",
+    "period": "P5",
+    "desc": "19世纪英国透视教科书作者。",
+    "sources": [
+      "S017"
+    ]
+  },
+  {
+    "id": "P29",
+    "label": "沃尔夫林",
+    "label_orig": "Heinrich Wölfflin",
+    "type": "PER",
+    "period": "P6",
+    "desc": "形式分析五范畴，界定图学与风格的分界。",
+    "sources": [
+      "S028"
+    ]
+  },
+  {
+    "id": "P30",
+    "label": "拉斯金",
+    "label_orig": "John Ruskin",
+    "type": "PER",
+    "period": "P6",
+    "desc": "《建筑七灯》对测绘与装饰摹写的伦理批评。",
+    "sources": [
+      "S030"
+    ]
+  },
+  {
+    "id": "P31",
+    "label": "莫里斯",
+    "label_orig": "William Morris",
+    "type": "PER",
+    "period": "P6",
+    "desc": "工艺与图样的伦理化，工艺美术运动旗手。",
+    "sources": [
+      "S029"
+    ]
+  },
+  {
+    "id": "P32",
+    "label": "施马索",
+    "label_orig": "August Schmarsow",
+    "type": "PER",
+    "period": "P6",
+    "desc": "「空间感」理论，连接图学与知觉。",
+    "sources": [
+      "S036"
+    ]
+  },
+  {
+    "id": "P33",
+    "label": "沃林格",
+    "label_orig": "Wilhelm Worringer",
+    "type": "PER",
+    "period": "P6",
+    "desc": "抽象冲动理论，为几何基础提供美学依据。",
+    "sources": [
+      "S037"
+    ]
+  },
+  {
+    "id": "P34",
+    "label": "穆特修斯",
+    "label_orig": "Hermann Muthesius",
+    "type": "PER",
+    "period": "P6",
+    "desc": "英国工艺的德国转译者，制造联盟类型化主张者。",
+    "sources": [
+      "S032",
+      "S033"
+    ]
+  },
+  {
+    "id": "P35",
+    "label": "贝伦斯",
+    "label_orig": "Peter Behrens",
+    "type": "PER",
+    "period": "P6",
+    "desc": "AEG 企业设计，工业形式的转向前夜。",
+    "sources": [
+      "S034",
+      "S035"
+    ]
+  },
+  {
+    "id": "P36",
+    "label": "伊顿",
+    "label_orig": "Johannes Itten",
+    "type": "PER",
+    "period": "P7",
+    "desc": "1919–1923 主持 Vorkurs，色彩星与材料练习。",
+    "sources": [
+      "S041",
+      "S042"
+    ]
+  },
+  {
+    "id": "P37",
+    "label": "莫霍利-纳吉",
+    "label_orig": "László Moholy-Nagy",
+    "type": "PER",
+    "period": "P7",
+    "desc": "1923 接掌 Vorkurs，以构造练习取代绘画基础。",
+    "sources": [
+      "S043",
+      "S044",
+      "S045"
+    ]
+  },
+  {
+    "id": "P38",
+    "label": "康定斯基",
+    "label_orig": "Wassily Kandinsky",
+    "type": "PER",
+    "period": "P7",
+    "desc": "形式元素的分析语法，「内在必然性」。",
+    "sources": [
+      "S046",
+      "S047"
+    ]
+  },
+  {
+    "id": "P39",
+    "label": "克利",
+    "label_orig": "Paul Klee",
+    "type": "PER",
+    "period": "P7",
+    "desc": "形式发生学（Formatio）与教学手记。",
+    "sources": [
+      "S048",
+      "S049"
+    ]
+  },
+  {
+    "id": "P40",
+    "label": "阿尔伯斯",
+    "label_orig": "Josef Albers",
+    "type": "PER",
+    "period": "P7",
+    "desc": "1923 协教、1928 接掌 Vorkurs；折纸与材料经济性。",
+    "sources": [
+      "S050",
+      "S051"
+    ]
+  },
+  {
+    "id": "P41",
+    "label": "施莱默",
+    "label_orig": "Oskar Schlemmer",
+    "type": "PER",
+    "period": "P7",
+    "desc": "舞台中「人—空间—图」的关系实验。",
+    "sources": [
+      "S059"
+    ]
+  },
+  {
+    "id": "P42",
+    "label": "莫尔纳",
+    "label_orig": "Farkas Molnár",
+    "type": "PER",
+    "period": "P7",
+    "desc": "包豪斯舞台的空间构型实验。",
+    "sources": [
+      "S059"
+    ]
+  },
+  {
+    "id": "P43",
+    "label": "格罗皮乌斯",
+    "label_orig": "Walter Gropius",
+    "type": "PER",
+    "period": "P7",
+    "desc": "包豪斯创办者，1919 年纲领与 1937 美国迁移。",
+    "sources": [
+      "S040",
+      "S052",
+      "S053",
+      "S054"
+    ]
+  },
+  {
+    "id": "P44",
+    "label": "拜耶",
+    "label_orig": "Herbert Bayer",
+    "type": "PER",
+    "period": "P8",
+    "desc": "1938 MoMA 图录编者，美国接受史的建构者。",
+    "sources": [
+      "S054"
+    ]
+  },
+  {
+    "id": "P45",
+    "label": "惠特福德",
+    "label_orig": "Frank Whitford",
+    "type": "PER",
+    "period": "P8",
+    "desc": "包豪斯通史作者（二手研究者）。",
+    "sources": [
+      "S057"
+    ]
+  },
+  {
+    "id": "P46",
+    "label": "罗宾·埃文斯",
+    "label_orig": "Robin Evans",
+    "type": "PER",
+    "period": "P8",
+    "desc": "「三种几何」理论框架提出者。",
+    "sources": [
+      "S065"
+    ]
+  },
+  {
+    "id": "P47",
+    "label": "佩雷斯-戈麦斯",
+    "label_orig": "Alberto Pérez-Gómez",
+    "type": "PER",
+    "period": "P8",
+    "desc": "「透视之枢」认识论论证者。",
+    "sources": [
+      "S066"
+    ]
+  },
+  {
+    "id": "P48",
+    "label": "佩夫斯纳",
+    "label_orig": "Nikolaus Pevsner",
+    "type": "PER",
+    "period": "P8",
+    "desc": "学院制度史研究者。",
+    "sources": [
+      "S064"
+    ]
+  },
+  {
+    "id": "P49",
+    "label": "维特鲁威",
+    "label_orig": "Vitruvius",
+    "type": "PER",
+    "period": "P1",
+    "desc": "《建筑十书》作者，比例与「线画」(ichnographia) 的古典源头。",
+    "sources": [
+      "S002",
+      "S008"
+    ]
+  },
+  {
+    "id": "P50",
+    "label": "欧几里得",
+    "label_orig": "Euclid",
+    "type": "PER",
+    "period": "P1",
+    "desc": "《光学》中视线锥的最早几何化表述。",
+    "sources": [
+      "S003",
+      "S011"
+    ]
+  },
+  {
+    "id": "P51",
+    "label": "开普勒",
+    "label_orig": "Johannes Kepler",
+    "type": "PER",
+    "period": "P2",
+    "desc": "以透视解释天文成像，承接圭多巴尔多。",
+    "sources": [
+      "S011"
+    ]
+  },
+  {
+    "id": "P52",
+    "label": "伽利略",
+    "label_orig": "Galileo Galilei",
+    "type": "PER",
+    "period": "P2",
+    "desc": "望远镜成像与透视关系的经验转向。",
+    "sources": [
+      "S013",
+      "S011"
+    ]
+  },
+  {
+    "id": "P53",
+    "label": "阿基米德",
+    "label_orig": "Archimedes",
+    "type": "PER",
+    "period": "P1",
+    "desc": "古代机械与测量传统，图学的技术前史。",
+    "sources": [
+      "S006",
+      "S067"
+    ]
+  },
+  {
+    "id": "P54",
+    "label": "洛里亚",
+    "label_orig": "Mariano Luigi Lori",
+    "type": "PER",
+    "period": "P5",
+    "desc": "19世纪透视史学的整理者之一。",
+    "sources": [
+      "S025"
+    ]
+  },
+  {
+    "id": "P55",
+    "label": "舒瓦西",
+    "label_orig": "Auguste Choisy",
+    "type": "PER",
+    "period": "P6",
+    "desc": "《建筑史》以轴测图重构建筑，图学与建筑史的合流。",
+    "sources": [
+      "S067",
+      "S063"
+    ]
+  },
+  {
+    "id": "P56",
+    "label": "杜克",
+    "label_orig": "Eugène Viollet-le-Duc",
+    "type": "PER",
+    "period": "P5",
+    "desc": "以理性主义制图重构中世纪建造逻辑。",
+    "sources": [
+      "S067",
+      "S063"
+    ]
+  },
+  {
+    "id": "P57",
+    "label": "森佩尔",
+    "label_orig": "Gottfried Semper",
+    "type": "PER",
+    "period": "P5",
+    "desc": "材料与「结」(Knoten) 理论，工艺到建筑的桥梁。",
+    "sources": [
+      "S032",
+      "S036"
+    ]
+  },
+  {
+    "id": "P58",
+    "label": "李格尔",
+    "label_orig": "Alois Riegl",
+    "type": "PER",
+    "period": "P6",
+    "desc": "「艺术意志」概念的原初提出者。",
+    "sources": [
+      "S033",
+      "S028"
+    ]
+  },
+  {
+    "id": "P59",
+    "label": "阿道夫·卢斯",
+    "label_orig": "Adolf Loos",
+    "type": "PER",
+    "period": "P6",
+    "desc": "《装饰与罪恶》，装饰批评的激进文本。",
+    "sources": [
+      "S028",
+      "S029"
+    ]
+  },
+  {
+    "id": "P60",
+    "label": "凡·德·威尔德",
+    "label_orig": "Henry van de Velde",
+    "type": "PER",
+    "period": "P6",
+    "desc": "魏玛工艺学校前身的主持者，包豪斯建制前史。",
+    "sources": [
+      "S056",
+      "S040"
+    ]
+  },
+  {
+    "id": "P61",
+    "label": "巴特宁",
+    "label_orig": "Otto Bartning",
+    "type": "PER",
+    "period": "P6",
+    "desc": "1919年包豪斯筹建的竞争方案作者。",
+    "sources": [
+      "S056",
+      "S057"
+    ]
+  },
+  {
+    "id": "P62",
+    "label": "迈耶",
+    "label_orig": "Hannes Meyer",
+    "type": "PER",
+    "period": "P7",
+    "desc": "1928–1930 包豪斯校长，科学化与标准化路线的极端化。",
+    "sources": [
+      "S038",
+      "S039"
+    ]
+  },
+  {
+    "id": "P63",
+    "label": "米斯",
+    "label_orig": "Ludwig Mies van der Rohe",
+    "type": "PER",
+    "period": "P7",
+    "desc": "1930–1933 包豪斯校长，柏林时期。",
+    "sources": [
+      "S039",
+      "S038"
+    ]
+  },
+  {
+    "id": "P64",
+    "label": "布劳耶",
+    "label_orig": "Marcel Breuer",
+    "type": "PER",
+    "period": "P7",
+    "desc": "家具工坊，材料与构造的图学转化。",
+    "sources": [
+      "S038",
+      "S043"
+    ]
+  },
+  {
+    "id": "P65",
+    "label": "斯托尔策",
+    "label_orig": "Gunta Stölzl",
+    "type": "PER",
+    "period": "P7",
+    "desc": "纺织工坊，图样(pattern) 的工业化生成。",
+    "sources": [
+      "S038",
+      "S050"
+    ]
+  },
+  {
+    "id": "P66",
+    "label": "希尔德布兰特",
+    "label_orig": "Hans Hildebrandt",
+    "type": "PER",
+    "period": "P7",
+    "desc": "包豪斯时期的艺术史写作与教学。",
+    "sources": [
+      "S038",
+      "S055"
+    ]
+  },
+  {
+    "id": "P67",
+    "label": "泽维尔",
+    "label_orig": "Alexander Dorner",
+    "type": "PER",
+    "period": "P8",
+    "desc": "博物馆中的「氛围空间」实验，图学与展陈。",
+    "sources": [
+      "S061",
+      "S054"
+    ]
+  },
+  {
+    "id": "P68",
+    "label": "凯佩斯",
+    "label_orig": "Gyorgy Kepes",
+    "type": "PER",
+    "period": "P8",
+    "desc": "《视觉语言》，新包豪斯的知觉教学中介。",
+    "sources": [
+      "S045",
+      "S044"
+    ]
+  },
+  {
+    "id": "P69",
+    "label": "莫霍利夫人",
+    "label_orig": "Lucia Moholy",
+    "type": "PER",
+    "period": "P7",
+    "desc": "包豪斯摄影档案的建构者，图像著录的关键人物。",
+    "sources": [
+      "S058",
+      "S053"
+    ]
+  },
+  {
+    "id": "P70",
+    "label": "纳吉夫人的作坊",
+    "label_orig": "Sibyl Moholy-Nagy",
+    "type": "PER",
+    "period": "P8",
+    "desc": "建筑史书写，包豪斯叙事的传播者。",
+    "sources": [
+      "S057",
+      "S060"
+    ]
+  },
+  {
+    "id": "P71",
+    "label": "埃文斯（编辑）",
+    "label_orig": "Joan Evans",
+    "type": "PER",
+    "period": "P8",
+    "desc": "19世纪透视文献的现代整理。",
+    "sources": [
+      "S017",
+      "S025"
+    ]
+  },
+  {
+    "id": "P72",
+    "label": "肯普（研究者）",
+    "label_orig": "Martin Kemp",
+    "type": "PER",
+    "period": "P8",
+    "desc": "透视—光学跨期综述的权威（二手研究者）。",
+    "sources": [
+      "S016"
+    ]
+  },
+  {
+    "id": "P73",
+    "label": "博斯（研究者）",
+    "label_orig": "Henk J. M. Bos",
+    "type": "PER",
+    "period": "P8",
+    "desc": "作图认识论研究者（二手研究者）。",
+    "sources": [
+      "S015",
+      "S018"
+    ]
+  },
+  {
+    "id": "P74",
+    "label": "泰勒（研究者）",
+    "label_orig": "Richard Taylor（研究者）",
+    "type": "PER",
+    "period": "P5",
+    "desc": "19世纪透视教科书作者（一手）。",
+    "sources": [
+      "S017"
+    ]
+  },
+  {
+    "id": "P75",
+    "label": "佩莱格里诺",
+    "label_orig": "Pellegrino Tibaldi",
+    "type": "PER",
+    "period": "P1",
+    "desc": "将米开朗基罗造型与透视结合的波伦亚画家。",
+    "sources": [
+      "S010",
+      "S021"
+    ]
+  },
+  {
+    "id": "P76",
+    "label": "祖卡里",
+    "label_orig": "Federico Zuccari",
+    "type": "PER",
+    "period": "P1",
+    "desc": "「内在设计」(disegno interno) 理论，图与观念的分野。",
+    "sources": [
+      "S010",
+      "S028"
+    ]
+  },
+  {
+    "id": "P77",
+    "label": "贝洛里",
+    "label_orig": "Giovanni Pietro Bellori",
+    "type": "PER",
+    "period": "P2",
+    "desc": "学院派「理念」(idea) 理论，透视的规范地位。",
+    "sources": [
+      "S022",
+      "S064"
+    ]
+  },
+  {
+    "id": "P78",
+    "label": "弗拉·卢卡",
+    "label_orig": "Fra Luca Pacioli",
+    "type": "PER",
+    "period": "P1",
+    "desc": "《神圣比例》，比例与透视的数学共源。",
+    "sources": [
+      "S003",
+      "S006"
+    ]
+  },
+  {
+    "id": "P79",
+    "label": "柯布西耶",
+    "label_orig": "Le Corbusier",
+    "type": "PER",
+    "period": "P8",
+    "desc": "《走向新建筑》，图学与「体量」论述的现代转折。",
+    "sources": [
+      "S063",
+      "S065"
+    ]
+  },
+  {
+    "id": "P80",
+    "label": "吉迪恩",
+    "label_orig": "Sigfried Giedion",
+    "type": "PER",
+    "period": "P8",
+    "desc": "《空间·时间·建筑》，图学叙事的现代主义整合。",
+    "sources": [
+      "S063",
+      "S060"
+    ]
+  },
+  {
+    "id": "C01",
+    "label": "视觉金字塔",
+    "label_orig": "piramide visiva",
+    "type": "CON",
+    "period": "P1",
+    "desc": "视线从眼点出发构成的锥体，画布即其截面。",
+    "sources": [
+      "S001"
+    ]
+  },
+  {
+    "id": "C02",
+    "label": "消失点（灭点）",
+    "label_orig": "punto centrico",
+    "type": "CON",
+    "period": "P1",
+    "desc": "平行线在画面上的汇聚点，透视的单点约定。",
+    "sources": [
+      "S001",
+      "S009"
+    ]
+  },
+  {
+    "id": "C03",
+    "label": "距离点",
+    "label_orig": "point de distance",
+    "type": "CON",
+    "period": "P1",
+    "desc": "维阿托提出的作图辅助点，决定景深比例。",
+    "sources": [
+      "S005"
+    ]
+  },
+  {
+    "id": "C04",
+    "label": "透视窗",
+    "label_orig": "Fenster / velo",
+    "type": "CON",
+    "period": "P1",
+    "desc": "阿尔伯蒂的「窗」隐喻与丢勒的实体装置。",
+    "sources": [
+      "S001",
+      "S006"
+    ]
+  },
+  {
+    "id": "C05",
+    "label": "截景构图",
+    "label_orig": "intersegazione",
+    "type": "CON",
+    "period": "P1",
+    "desc": "以画面截取视觉金字塔的方法论操作。",
+    "sources": [
+      "S001",
+      "S003"
+    ]
+  },
+  {
+    "id": "C06",
+    "label": "两点透视",
+    "label_orig": "prospettiva a due punti",
+    "type": "CON",
+    "period": "P1",
+    "desc": "维尼奥拉规范化的斜视作图法。",
+    "sources": [
+      "S009"
+    ]
+  },
+  {
+    "id": "C07",
+    "label": "舞台透视",
+    "label_orig": "scena tragica",
+    "type": "CON",
+    "period": "P1",
+    "desc": "塞利奥将透视用于剧场布景的类型化。",
+    "sources": [
+      "S007"
+    ]
+  },
+  {
+    "id": "C08",
+    "label": "透视机",
+    "label_orig": "perspectograph",
+    "type": "CON",
+    "period": "P1",
+    "desc": "将观察者—对象—画面关系机械化的装置。",
+    "sources": [
+      "S006",
+      "S008"
+    ]
+  },
+  {
+    "id": "C09",
+    "label": "射影对应",
+    "label_orig": "involution / projection",
+    "type": "CON",
+    "period": "P2",
+    "desc": "德萨格以圆锥截线建立的对应关系。",
+    "sources": [
+      "S014"
+    ]
+  },
+  {
+    "id": "C10",
+    "label": "作图精确性",
+    "label_orig": "constructio",
+    "type": "CON",
+    "period": "P2",
+    "desc": "笛卡尔传统中「可构造性」作为精确性标准。",
+    "sources": [
+      "S015"
+    ]
+  },
+  {
+    "id": "C11",
+    "label": "大气透视",
+    "label_orig": "prospettiva aerea",
+    "type": "CON",
+    "period": "P2",
+    "desc": "以空气层与色彩衰减表现深度。",
+    "sources": [
+      "S027"
+    ]
+  },
+  {
+    "id": "C12",
+    "label": "反高光/错觉穹顶",
+    "label_orig": "quadratura",
+    "type": "CON",
+    "period": "P2",
+    "desc": "波佐式天顶透视的错觉构造。",
+    "sources": [
+      "S019"
+    ]
+  },
+  {
+    "id": "C13",
+    "label": "透视还原",
+    "label_orig": "restitution perspective",
+    "type": "CON",
+    "period": "P2",
+    "desc": "由透视图反推真实尺寸与位置的操作。",
+    "sources": [
+      "S014",
+      "S018"
+    ]
+  },
+  {
+    "id": "C14",
+    "label": "学院透视教学",
+    "label_orig": "accademia",
+    "type": "CON",
+    "period": "P3",
+    "desc": "透视作为美术学院入学与基础科目制度化。",
+    "sources": [
+      "S021",
+      "S022",
+      "S064"
+    ]
+  },
+  {
+    "id": "C15",
+    "label": "术语词典化",
+    "label_orig": "dictionary term",
+    "type": "CON",
+    "period": "P3",
+    "desc": "「Perspective」在百科词典中获得稳定界说。",
+    "sources": [
+      "S023"
+    ]
+  },
+  {
+    "id": "C16",
+    "label": "工艺图版",
+    "label_orig": "planche",
+    "type": "CON",
+    "period": "P3",
+    "desc": "《百科全书》以分解动作呈现工艺知识。",
+    "sources": [
+      "S024"
+    ]
+  },
+  {
+    "id": "C17",
+    "label": "知识分类树",
+    "label_orig": "arbre des connaissances",
+    "type": "CON",
+    "period": "P3",
+    "desc": "达朗贝尔的知识谱系图，图学归入「记忆/想象」。",
+    "sources": [
+      "S024"
+    ]
+  },
+  {
+    "id": "C18",
+    "label": "画法几何",
+    "label_orig": "géométrie descriptive",
+    "type": "CON",
+    "period": "P4",
+    "desc": "以二正交投影表达三维体的通用方法。",
+    "sources": [
+      "S025"
+    ]
+  },
+  {
+    "id": "C19",
+    "label": "投影面体系",
+    "label_orig": "plan de projection",
+    "type": "CON",
+    "period": "P4",
+    "desc": "水平/垂直双投影面的正交表达系统。",
+    "sources": [
+      "S025"
+    ]
+  },
+  {
+    "id": "C20",
+    "label": "工程制图",
+    "label_orig": "engineering drawing",
+    "type": "CON",
+    "period": "P5",
+    "desc": "由画法几何派生的标准化施工语言。",
+    "sources": [
+      "S067"
+    ]
+  },
+  {
+    "id": "C21",
+    "label": "主观透视",
+    "label_orig": "subjektive Perspektive",
+    "type": "CON",
+    "period": "P5",
+    "desc": "考虑知觉曲率的透视修正理论。",
+    "sources": [
+      "S026"
+    ]
+  },
+  {
+    "id": "C22",
+    "label": "视觉矫正",
+    "label_orig": "optical correction",
+    "type": "CON",
+    "period": "P5",
+    "desc": "古典建筑中为抵消视错觉的几何调整。",
+    "sources": [
+      "S026"
+    ]
+  },
+  {
+    "id": "C23",
+    "label": "类型化",
+    "label_orig": "Typisierung",
+    "type": "CON",
+    "period": "P6",
+    "desc": "制造联盟论战中标准化与类型化的主张。",
+    "sources": [
+      "S033"
+    ]
+  },
+  {
+    "id": "C24",
+    "label": "艺术意志",
+    "label_orig": "Kunstwollen",
+    "type": "CON",
+    "period": "P6",
+    "desc": "与类型化相对、强调个体造型意志的论战概念。",
+    "sources": [
+      "S033"
+    ]
+  },
+  {
+    "id": "C25",
+    "label": "空间感",
+    "label_orig": "Raumgefühl",
+    "type": "CON",
+    "period": "P6",
+    "desc": "以身体经验理解空间的形式理论。",
+    "sources": [
+      "S036"
+    ]
+  },
+  {
+    "id": "C26",
+    "label": "抽象冲动",
+    "label_orig": "Abstraktionsdrang",
+    "type": "CON",
+    "period": "P6",
+    "desc": "几何抽象的心理动因，为形式基础课提供美学依据。",
+    "sources": [
+      "S037"
+    ]
+  },
+  {
+    "id": "C27",
+    "label": "总体艺术",
+    "label_orig": "Gesamtkunstwerk",
+    "type": "CON",
+    "period": "P7",
+    "desc": "包豪斯纲领中艺术与工艺统一的构想。",
+    "sources": [
+      "S040"
+    ]
+  },
+  {
+    "id": "C28",
+    "label": "基础课程",
+    "label_orig": "Vorkurs",
+    "type": "CON",
+    "period": "P7",
+    "desc": "包豪斯半年制预备课程，图学训练的现代形态。",
+    "sources": [
+      "S038",
+      "S041",
+      "S050"
+    ]
+  },
+  {
+    "id": "C29",
+    "label": "材料练习",
+    "label_orig": "Materialstudium",
+    "type": "CON",
+    "period": "P7",
+    "desc": "以触觉与材料属性为起点的形式训练。",
+    "sources": [
+      "S041",
+      "S043",
+      "S050"
+    ]
+  },
+  {
+    "id": "C30",
+    "label": "色彩星",
+    "label_orig": "Farbenstern",
+    "type": "CON",
+    "period": "P7",
+    "desc": "伊顿的七色对比与色环体系。",
+    "sources": [
+      "S042"
+    ]
+  },
+  {
+    "id": "C31",
+    "label": "构造练习",
+    "label_orig": "Konstruktionslehre",
+    "type": "CON",
+    "period": "P7",
+    "desc": "莫霍利以平衡/张力取代绘画基础的训练法。",
+    "sources": [
+      "S043"
+    ]
+  },
+  {
+    "id": "C32",
+    "label": "点线面语法",
+    "label_orig": "Punkt und Linie",
+    "type": "CON",
+    "period": "P7",
+    "desc": "形式元素的分析性语法体系。",
+    "sources": [
+      "S046"
+    ]
+  },
+  {
+    "id": "C33",
+    "label": "内在必然性",
+    "label_orig": "innere Notwendigkeit",
+    "type": "CON",
+    "period": "P7",
+    "desc": "康定斯基形式选择的精神性依据。",
+    "sources": [
+      "S047"
+    ]
+  },
+  {
+    "id": "C34",
+    "label": "形式发生学",
+    "label_orig": "Formatio",
+    "type": "CON",
+    "period": "P7",
+    "desc": "克利关于图形生成过程的教学概念。",
+    "sources": [
+      "S048",
+      "S049"
+    ]
+  },
+  {
+    "id": "C35",
+    "label": "折纸经济性",
+    "label_orig": "Falten / Ökonomie",
+    "type": "CON",
+    "period": "P7",
+    "desc": "阿尔伯斯以单张纸的折叠实现最小材料最大形式。",
+    "sources": [
+      "S050"
+    ]
+  },
+  {
+    "id": "C36",
+    "label": "色彩构成",
+    "label_orig": "Interaction of Color",
+    "type": "CON",
+    "period": "P8",
+    "desc": "阿尔伯斯在耶鲁发展的相对色彩教学。",
+    "sources": [
+      "S051"
+    ]
+  },
+  {
+    "id": "C37",
+    "label": "新视觉",
+    "label_orig": "New Vision",
+    "type": "CON",
+    "period": "P8",
+    "desc": "摄影、光与材料综合的知觉训练纲领。",
+    "sources": [
+      "S044"
+    ]
+  },
+  {
+    "id": "C38",
+    "label": "设计通识",
+    "label_orig": "design fundamentals",
+    "type": "CON",
+    "period": "P8",
+    "desc": "美国设计学院(Bauhaus Chicago)的通识课程理念。",
+    "sources": [
+      "S045"
+    ]
+  },
+  {
+    "id": "C39",
+    "label": "三种几何",
+    "label_orig": "three geometries",
+    "type": "CON",
+    "period": "P8",
+    "desc": "透视、画法几何与拓扑的解释框架（埃文斯）。",
+    "sources": [
+      "S065"
+    ]
+  },
+  {
+    "id": "C40",
+    "label": "透视之枢",
+    "label_orig": "perspective hinge",
+    "type": "CON",
+    "period": "P8",
+    "desc": "透视作为古典—现代认识论转换枢纽的论证。",
+    "sources": [
+      "S066"
+    ]
+  },
+  {
+    "id": "C41",
+    "label": "线画（平面图）",
+    "label_orig": "ichnographia",
+    "type": "CON",
+    "period": "P1",
+    "desc": "维特鲁威的三种制图（平面/立面/透视）之分。",
+    "sources": [
+      "S002"
+    ]
+  },
+  {
+    "id": "C42",
+    "label": "正投影",
+    "label_orig": "orthographia",
+    "type": "CON",
+    "period": "P1",
+    "desc": "立面图的古典术语，正交表达的源头。",
+    "sources": [
+      "S002"
+    ]
+  },
+  {
+    "id": "C43",
+    "label": "比例体系",
+    "label_orig": "proportio",
+    "type": "CON",
+    "period": "P1",
+    "desc": "数值比例与视觉比例的区分，图学的古典约束。",
+    "sources": [
+      "S002",
+      "S003"
+    ]
+  },
+  {
+    "id": "C44",
+    "label": "神圣比例",
+    "label_orig": "divina proportio",
+    "type": "CON",
+    "period": "P1",
+    "desc": "黄金分割的文艺复兴数学化。",
+    "sources": [
+      "S003"
+    ]
+  },
+  {
+    "id": "C45",
+    "label": "内在设计",
+    "label_orig": "disegno interno",
+    "type": "CON",
+    "period": "P1",
+    "desc": "祖卡里：图（disegno）作为心智构形的理论。",
+    "sources": [
+      "S010"
+    ]
+  },
+  {
+    "id": "C46",
+    "label": "理念",
+    "label_orig": "idea",
+    "type": "CON",
+    "period": "P2",
+    "desc": "学院派关于理想形的规范概念。",
+    "sources": [
+      "S022"
+    ]
+  },
+  {
+    "id": "C47",
+    "label": "光学视线锥",
+    "label_orig": "visual cone",
+    "type": "CON",
+    "period": "P1",
+    "desc": "欧几里得《光学》的视线锥模型。",
+    "sources": [
+      "S003",
+      "S011"
+    ]
+  },
+  {
+    "id": "C48",
+    "label": "暗箱",
+    "label_orig": "camera obscura",
+    "type": "CON",
+    "period": "P2",
+    "desc": "以光学装置验证透视成像。",
+    "sources": [
+      "S013",
+      "S019"
+    ]
+  },
+  {
+    "id": "C49",
+    "label": "轴测投影",
+    "label_orig": "axonometry",
+    "type": "CON",
+    "period": "P5",
+    "desc": "保持平行性的三维表达，与透视相对。",
+    "sources": [
+      "S067",
+      "S063"
+    ]
+  },
+  {
+    "id": "C50",
+    "label": "多视图投影",
+    "label_orig": "multiview projection",
+    "type": "CON",
+    "period": "P5",
+    "desc": "三视图的正交表达标准化。",
+    "sources": [
+      "S067"
+    ]
+  },
+  {
+    "id": "C51",
+    "label": "剖面",
+    "label_orig": "section",
+    "type": "CON",
+    "period": "P5",
+    "desc": "以切割揭示内部构造的图学操作。",
+    "sources": [
+      "S067",
+      "S056"
+    ]
+  },
+  {
+    "id": "C52",
+    "label": "节点/结",
+    "label_orig": "Knoten",
+    "type": "CON",
+    "period": "P5",
+    "desc": "森佩尔的构造连接理论，工艺的形式原点。",
+    "sources": [
+      "S032",
+      "S036"
+    ]
+  },
+  {
+    "id": "C53",
+    "label": "装饰批评",
+    "label_orig": "Ornamentkritik",
+    "type": "CON",
+    "period": "P6",
+    "desc": "对装饰的伦理与进化论批判。",
+    "sources": [
+      "S029",
+      "S028"
+    ]
+  },
+  {
+    "id": "C54",
+    "label": "空间—时间",
+    "label_orig": "space-time",
+    "type": "CON",
+    "period": "P8",
+    "desc": "现代主义图学叙事对时空的综合。",
+    "sources": [
+      "S063",
+      "S060"
+    ]
+  },
+  {
+    "id": "C55",
+    "label": "视觉语言",
+    "label_orig": "language of vision",
+    "type": "CON",
+    "period": "P8",
+    "desc": "凯佩斯：知觉要素的语法化。",
+    "sources": [
+      "S045",
+      "S044"
+    ]
+  },
+  {
+    "id": "C56",
+    "label": "图样（pattern）",
+    "label_orig": "pattern",
+    "type": "CON",
+    "period": "P7",
+    "desc": "纺织工坊中可重复生成的图样逻辑。",
+    "sources": [
+      "S038",
+      "S050"
+    ]
+  },
+  {
+    "id": "C57",
+    "label": "三视图",
+    "label_orig": "three-view drawing",
+    "type": "CON",
+    "period": "P5",
+    "desc": "工程制图的基本视图组合。",
+    "sources": [
+      "S067"
+    ]
+  },
+  {
+    "id": "C58",
+    "label": "标准化",
+    "label_orig": "Normung",
+    "type": "CON",
+    "period": "P6",
+    "desc": "制造联盟的工业标准主张，与类型化互补。",
+    "sources": [
+      "S033",
+      "S067"
+    ]
+  },
+  {
+    "id": "C59",
+    "label": "形式生成",
+    "label_orig": "Gestaltung",
+    "type": "CON",
+    "period": "P7",
+    "desc": "包豪斯核心动词：赋形而非描绘。",
+    "sources": [
+      "S040",
+      "S048"
+    ]
+  },
+  {
+    "id": "C60",
+    "label": "比例—模数",
+    "label_orig": "module",
+    "type": "CON",
+    "period": "P4",
+    "desc": "画法几何与建造之间的模数中介。",
+    "sources": [
+      "S025",
+      "S067"
+    ]
+  },
+  {
+    "id": "C61",
+    "label": "空间氛围",
+    "label_orig": "Raumstimmung",
+    "type": "CON",
+    "period": "P8",
+    "desc": "展陈中的图学与知觉营造。",
+    "sources": [
+      "S061"
+    ]
+  },
+  {
+    "id": "C62",
+    "label": "体量",
+    "label_orig": "volume",
+    "type": "CON",
+    "period": "P8",
+    "desc": "柯布西耶以体量取代装饰的论述核心。",
+    "sources": [
+      "S063",
+      "S065"
+    ]
+  },
+  {
+    "id": "C63",
+    "label": "平面图",
+    "label_orig": "plan",
+    "type": "CON",
+    "period": "P2",
+    "desc": "建筑图的第一要素，与透视互为表里。",
+    "sources": [
+      "S002",
+      "S019"
+    ]
+  },
+  {
+    "id": "C64",
+    "label": "透视网格",
+    "label_orig": "reticolato",
+    "type": "CON",
+    "period": "P1",
+    "desc": "以网格铺展地平面的作图基础设施。",
+    "sources": [
+      "S001",
+      "S006"
+    ]
+  },
+  {
+    "id": "C65",
+    "label": "操作分解图",
+    "label_orig": "operational diagram",
+    "type": "CON",
+    "period": "P3",
+    "desc": "《百科全书》图版的认知装置。",
+    "sources": [
+      "S024",
+      "S067"
+    ]
+  },
+  {
+    "id": "C66",
+    "label": "图版序列",
+    "label_orig": "plate series",
+    "type": "CON",
+    "period": "P3",
+    "desc": "以多幅图版构成叙事与论证。",
+    "sources": [
+      "S019",
+      "S024"
+    ]
+  },
+  {
+    "id": "C67",
+    "label": "现代主义正统",
+    "label_orig": "modernist canon",
+    "type": "CON",
+    "period": "P8",
+    "desc": "被批判性重估的包豪斯叙事。",
+    "sources": [
+      "S062",
+      "S057"
+    ]
+  },
+  {
+    "id": "C70",
+    "label": "跨文化透视传播",
+    "label_orig": "cross-cultural transmission",
+    "type": "CON",
+    "period": "P2",
+    "desc": "波佐图版经传教士传入东亚的路径。",
+    "sources": [
+      "S019",
+      "S054"
+    ]
+  },
+  {
+    "id": "C71",
+    "label": "投影几何",
+    "label_orig": "projective geometry",
+    "type": "CON",
+    "period": "P2",
+    "desc": "由德萨格—彭赛列发展的几何分支。",
+    "sources": [
+      "S014",
+      "S025"
+    ]
+  },
+  {
+    "id": "C72",
+    "label": "教学法转译",
+    "label_orig": "pedagogical translation",
+    "type": "CON",
+    "period": "P7",
+    "desc": "把数学图学转译为可训练的手上操作。",
+    "sources": [
+      "S041",
+      "S043"
+    ]
+  },
+  {
+    "id": "C73",
+    "label": "视觉经济",
+    "label_orig": "visual economy",
+    "type": "CON",
+    "period": "P5",
+    "desc": "以最少线条表达最多信息的制图原则。",
+    "sources": [
+      "S067",
+      "S017"
+    ]
+  },
+  {
+    "id": "C74",
+    "label": "空间知觉",
+    "label_orig": "spatial perception",
+    "type": "CON",
+    "period": "P6",
+    "desc": "以知觉心理学重新解释图学有效性。",
+    "sources": [
+      "S036",
+      "S026"
+    ]
+  },
+  {
+    "id": "O01",
+    "label": "《论绘画》",
+    "label_orig": "De pictura",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "阿尔伯蒂，1435 拉丁文本。",
+    "sources": [
+      "S001"
+    ]
+  },
+  {
+    "id": "O02",
+    "label": "《建筑十书》",
+    "label_orig": "De re aedificatoria",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "阿尔伯蒂，1485 首印。",
+    "sources": [
+      "S002"
+    ]
+  },
+  {
+    "id": "O03",
+    "label": "《绘画透视论》",
+    "label_orig": "De prospectiva pingendi",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "皮耶罗，约1480 手稿。",
+    "sources": [
+      "S003"
+    ]
+  },
+  {
+    "id": "O04",
+    "label": "《建筑论著》",
+    "label_orig": "Trattato di architettura",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "菲拉雷特，约1465。",
+    "sources": [
+      "S004"
+    ]
+  },
+  {
+    "id": "O05",
+    "label": "《人工透视》",
+    "label_orig": "De artificiali perspectiva",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "维阿托，1505。",
+    "sources": [
+      "S005"
+    ]
+  },
+  {
+    "id": "O06",
+    "label": "《测量指南》",
+    "label_orig": "Underweysung der Messung",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "丢勒，1525，含透视窗木刻。",
+    "sources": [
+      "S006"
+    ]
+  },
+  {
+    "id": "O07",
+    "label": "《建筑七书》",
+    "label_orig": "Regole generali",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "塞利奥，1537 起分册。",
+    "sources": [
+      "S007"
+    ]
+  },
+  {
+    "id": "O08",
+    "label": "《透视实践》",
+    "label_orig": "La pratica della perspettiva",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "巴尔巴罗，1568。",
+    "sources": [
+      "S008"
+    ]
+  },
+  {
+    "id": "O09",
+    "label": "《透视实践二规则》",
+    "label_orig": "Le due regole",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "维尼奥拉/达蒂，1583。",
+    "sources": [
+      "S009"
+    ]
+  },
+  {
+    "id": "O10",
+    "label": "《艺术论》",
+    "label_orig": "Trattato dell'arte",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "洛马佐，1584。",
+    "sources": [
+      "S010"
+    ]
+  },
+  {
+    "id": "O11",
+    "label": "《透视六卷》",
+    "label_orig": "Perspectivae libri sex",
+    "type": "OBJ",
+    "period": "P2",
+    "desc": "圭多巴尔多，1600。",
+    "sources": [
+      "S011"
+    ]
+  },
+  {
+    "id": "O12",
+    "label": "《透视术》",
+    "label_orig": "Van de verschaeuwing",
+    "type": "OBJ",
+    "period": "P2",
+    "desc": "斯蒂文，1605。",
+    "sources": [
+      "S012"
+    ]
+  },
+  {
+    "id": "O13",
+    "label": "《圆锥与平面初探》",
+    "label_orig": "Brouillon project",
+    "type": "OBJ",
+    "period": "P2",
+    "desc": "德萨格，1639。",
+    "sources": [
+      "S014"
+    ]
+  },
+  {
+    "id": "O14",
+    "label": "《绘画论》",
+    "label_orig": "Trattato della pittura",
+    "type": "OBJ",
+    "period": "P2",
+    "desc": "达·芬奇，1651 刊本。",
+    "sources": [
+      "S027"
+    ]
+  },
+  {
+    "id": "O15",
+    "label": "《画家与建筑家的透视》",
+    "label_orig": "Perspectiva pictorum",
+    "type": "OBJ",
+    "period": "P2",
+    "desc": "波佐，1693/1700。",
+    "sources": [
+      "S019"
+    ]
+  },
+  {
+    "id": "O16",
+    "label": "《大画书》",
+    "label_orig": "Groot Schilderboek",
+    "type": "OBJ",
+    "period": "P3",
+    "desc": "莱雷斯，1707。",
+    "sources": [
+      "S022"
+    ]
+  },
+  {
+    "id": "O17",
+    "label": "《百科词典》",
+    "label_orig": "Cyclopaedia",
+    "type": "OBJ",
+    "period": "P3",
+    "desc": "钱伯斯，1728。",
+    "sources": [
+      "S023"
+    ]
+  },
+  {
+    "id": "O18",
+    "label": "《圣母百花教堂记述》",
+    "label_orig": "Descrizione e studj",
+    "type": "OBJ",
+    "period": "P3",
+    "desc": "斯格里利，1733，测绘图版。",
+    "sources": [
+      "S020"
+    ]
+  },
+  {
+    "id": "O19",
+    "label": "《百科全书·图版卷》",
+    "label_orig": "Planches",
+    "type": "OBJ",
+    "period": "P3",
+    "desc": "狄德罗/达朗贝尔，1762–1772。",
+    "sources": [
+      "S024"
+    ]
+  },
+  {
+    "id": "O20",
+    "label": "《画法几何》",
+    "label_orig": "Géométrie descriptive",
+    "type": "OBJ",
+    "period": "P4",
+    "desc": "蒙日，1799（共和七年）。",
+    "sources": [
+      "S025"
+    ]
+  },
+  {
+    "id": "O21",
+    "label": "《古今透视史》",
+    "label_orig": "Histoire de la perspective",
+    "type": "OBJ",
+    "period": "P5",
+    "desc": "普德拉，1864。",
+    "sources": [
+      "S025"
+    ]
+  },
+  {
+    "id": "O22",
+    "label": "《主观透视》",
+    "label_orig": "Die subjektive Perspektive",
+    "type": "OBJ",
+    "period": "P5",
+    "desc": "豪克，1879。",
+    "sources": [
+      "S026"
+    ]
+  },
+  {
+    "id": "O23",
+    "label": "《线性透视》",
+    "label_orig": "Linear Perspective",
+    "type": "OBJ",
+    "period": "P5",
+    "desc": "泰勒，1839。",
+    "sources": [
+      "S017"
+    ]
+  },
+  {
+    "id": "O24",
+    "label": "《建筑七灯》",
+    "label_orig": "The Seven Lamps",
+    "type": "OBJ",
+    "period": "P6",
+    "desc": "拉斯金，1849。",
+    "sources": [
+      "S030"
+    ]
+  },
+  {
+    "id": "O25",
+    "label": "《艺术的希望与忧惧》",
+    "label_orig": "Hopes and Fears for Art",
+    "type": "OBJ",
+    "period": "P6",
+    "desc": "莫里斯，1882。",
+    "sources": [
+      "S029"
+    ]
+  },
+  {
+    "id": "O26",
+    "label": "《建筑创作的本质》",
+    "label_orig": "Das Wesen der architektonischen Schöpfung",
+    "type": "OBJ",
+    "period": "P6",
+    "desc": "施马索，1894。",
+    "sources": [
+      "S036"
+    ]
+  },
+  {
+    "id": "O27",
+    "label": "《抽象与移情》",
+    "label_orig": "Abstraktion und Einfühlung",
+    "type": "OBJ",
+    "period": "P6",
+    "desc": "沃林格，1908。",
+    "sources": [
+      "S037"
+    ]
+  },
+  {
+    "id": "O28",
+    "label": "《英国住宅》",
+    "label_orig": "Das englische Haus",
+    "type": "OBJ",
+    "period": "P6",
+    "desc": "穆特修斯，1904。",
+    "sources": [
+      "S032"
+    ]
+  },
+  {
+    "id": "O29",
+    "label": "AEG 产品目录与标识系统",
+    "label_orig": "AEG Katalog",
+    "type": "OBJ",
+    "period": "P6",
+    "desc": "贝伦斯，1908–1914。",
+    "sources": [
+      "S035"
+    ]
+  },
+  {
+    "id": "O30",
+    "label": "1914 科隆论战文本",
+    "label_orig": "Werkbundziele",
+    "type": "OBJ",
+    "period": "P6",
+    "desc": "穆特修斯，1914。",
+    "sources": [
+      "S033"
+    ]
+  },
+  {
+    "id": "O31",
+    "label": "《包豪斯纲领》",
+    "label_orig": "Bauhaus-Programm",
+    "type": "OBJ",
+    "period": "P7",
+    "desc": "格罗皮乌斯，1919，含《大教堂》木刻。",
+    "sources": [
+      "S040"
+    ]
+  },
+  {
+    "id": "O32",
+    "label": "伊顿 Vorkurs 课程笔记",
+    "label_orig": "Vorkurs notes",
+    "type": "OBJ",
+    "period": "P7",
+    "desc": "伊顿，1923。",
+    "sources": [
+      "S041"
+    ]
+  },
+  {
+    "id": "O33",
+    "label": "《点线面》",
+    "label_orig": "Punkt und Linie zu Fläche",
+    "type": "OBJ",
+    "period": "P7",
+    "desc": "康定斯基，1926，Bauhausbücher 9。",
+    "sources": [
+      "S046"
+    ]
+  },
+  {
+    "id": "O34",
+    "label": "《教学笔记》",
+    "label_orig": "Pädagogisches Skizzenbuch",
+    "type": "OBJ",
+    "period": "P7",
+    "desc": "克利，1925，Bauhausbücher 2。",
+    "sources": [
+      "S048"
+    ]
+  },
+  {
+    "id": "O35",
+    "label": "《从材料到建筑》",
+    "label_orig": "Von Material zu Architektur",
+    "type": "OBJ",
+    "period": "P7",
+    "desc": "莫霍利-纳吉，1929，Bauhausbücher 14。",
+    "sources": [
+      "S043"
+    ]
+  },
+  {
+    "id": "O36",
+    "label": "《包豪斯舞台》",
+    "label_orig": "Die Bühne im Bauhaus",
+    "type": "OBJ",
+    "period": "P7",
+    "desc": "施莱默等，1925，Bauhausbücher 4。",
+    "sources": [
+      "S059"
+    ]
+  },
+  {
+    "id": "O37",
+    "label": "阿尔伯斯折纸练习",
+    "label_orig": "Falten",
+    "type": "OBJ",
+    "period": "P7",
+    "desc": "阿尔伯斯，1928 前后，单页图版。",
+    "sources": [
+      "S050"
+    ]
+  },
+  {
+    "id": "O38",
+    "label": "《包豪斯丛书》",
+    "label_orig": "Bauhausbücher",
+    "type": "OBJ",
+    "period": "P7",
+    "desc": "1925–1930，14 卷。",
+    "sources": [
+      "S053"
+    ]
+  },
+  {
+    "id": "O39",
+    "label": "《新视觉》",
+    "label_orig": "The New Vision",
+    "type": "OBJ",
+    "period": "P8",
+    "desc": "莫霍利-纳吉，1938。",
+    "sources": [
+      "S044"
+    ]
+  },
+  {
+    "id": "O40",
+    "label": "《运动中的视觉》",
+    "label_orig": "Vision in Motion",
+    "type": "OBJ",
+    "period": "P8",
+    "desc": "莫霍利-纳吉，1947。",
+    "sources": [
+      "S045"
+    ]
+  },
+  {
+    "id": "O41",
+    "label": "《色彩构成》",
+    "label_orig": "Interaction of Color",
+    "type": "OBJ",
+    "period": "P8",
+    "desc": "阿尔伯斯，1963。",
+    "sources": [
+      "S051"
+    ]
+  },
+  {
+    "id": "O42",
+    "label": "MoMA《包豪斯1919–1928》图录",
+    "label_orig": "Bauhaus 1919–1928",
+    "type": "OBJ",
+    "period": "P8",
+    "desc": "拜耶/格罗皮乌斯编，1938。",
+    "sources": [
+      "S054"
+    ]
+  },
+  {
+    "id": "O43",
+    "label": "《投射的铸造》",
+    "label_orig": "The Projective Cast",
+    "type": "OBJ",
+    "period": "P8",
+    "desc": "罗宾·埃文斯，1995。",
+    "sources": [
+      "S065"
+    ]
+  },
+  {
+    "id": "O44",
+    "label": "《建筑再现与透视之枢》",
+    "label_orig": "Perspective Hinge",
+    "type": "OBJ",
+    "period": "P8",
+    "desc": "佩雷斯-戈麦斯/佩尔蒂埃，1997。",
+    "sources": [
+      "S066"
+    ]
+  },
+  {
+    "id": "O45",
+    "label": "《建筑十书》（古典原本）",
+    "label_orig": "De architectura",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "维特鲁威，古典文本，15世纪印本流传。",
+    "sources": [
+      "S002"
+    ]
+  },
+  {
+    "id": "O46",
+    "label": "《神圣比例》",
+    "label_orig": "De divina proportione",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "帕乔利，1509 威尼斯刊本。",
+    "sources": [
+      "S003"
+    ]
+  },
+  {
+    "id": "O47",
+    "label": "《光学》",
+    "label_orig": "Optica",
+    "type": "OBJ",
+    "period": "P1",
+    "desc": "欧几里得，中世纪拉丁译本流传。",
+    "sources": [
+      "S011"
+    ]
+  },
+  {
+    "id": "O48",
+    "label": "《透视实践》（契戈利）",
+    "label_orig": "Prospettiva pratica",
+    "type": "OBJ",
+    "period": "P2",
+    "desc": "契戈利，1638 身后刊。",
+    "sources": [
+      "S013"
+    ]
+  },
+  {
+    "id": "O49",
+    "label": "AEG 透平车间",
+    "label_orig": "AEG Turbinenhalle",
+    "type": "OBJ",
+    "period": "P6",
+    "desc": "贝伦斯，1909，工业建筑的图学典范。",
+    "sources": [
+      "S035"
+    ]
+  },
+  {
+    "id": "O50",
+    "label": "《装饰与罪恶》",
+    "label_orig": "Ornament und Verbrechen",
+    "type": "OBJ",
+    "period": "P6",
+    "desc": "卢斯，1908（1913 刊）。",
+    "sources": [
+      "S028",
+      "S029"
+    ]
+  },
+  {
+    "id": "O51",
+    "label": "《风格问题》",
+    "label_orig": "Stilfragen",
+    "type": "OBJ",
+    "period": "P6",
+    "desc": "李格尔，1893，装饰史的形式演化论。",
+    "sources": [
+      "S028",
+      "S033"
+    ]
+  },
+  {
+    "id": "O52",
+    "label": "《建筑史》",
+    "label_orig": "Histoire de l'architecture",
+    "type": "OBJ",
+    "period": "P6",
+    "desc": "舒瓦西，1899，轴测重构建筑史。",
+    "sources": [
+      "S067",
+      "S063"
+    ]
+  },
+  {
+    "id": "O53",
+    "label": "《包豪斯》杂志",
+    "label_orig": "bauhaus journal",
+    "type": "OBJ",
+    "period": "P7",
+    "desc": "1926–1931，包豪斯自我叙述的期刊装置。",
+    "sources": [
+      "S053",
+      "S058"
+    ]
+  },
+  {
+    "id": "O54",
+    "label": "《视觉语言》",
+    "label_orig": "Language of Vision",
+    "type": "OBJ",
+    "period": "P8",
+    "desc": "凯佩斯，1944。",
+    "sources": [
+      "S045",
+      "S044"
+    ]
+  },
+  {
+    "id": "O55",
+    "label": "《走向新建筑》",
+    "label_orig": "Vers une architecture",
+    "type": "OBJ",
+    "period": "P8",
+    "desc": "柯布西耶，1923。",
+    "sources": [
+      "S063",
+      "S065"
+    ]
+  },
+  {
+    "id": "O56",
+    "label": "《空间·时间·建筑》",
+    "label_orig": "Space, Time and Architecture",
+    "type": "OBJ",
+    "period": "P8",
+    "desc": "吉迪恩，1941。",
+    "sources": [
+      "S063",
+      "S060"
+    ]
+  },
+  {
+    "id": "O57",
+    "label": "三视图标准（DIN/ASA）",
+    "label_orig": "multiview standard",
+    "type": "OBJ",
+    "period": "P5",
+    "desc": "19世纪末—20世纪初的制图标准文本。",
+    "sources": [
+      "S067"
+    ]
+  },
+  {
+    "id": "O58",
+    "label": "包豪斯《大教堂》木刻",
+    "label_orig": "Kathedrale woodcut",
+    "type": "OBJ",
+    "period": "P7",
+    "desc": "费宁格，1919，纲领封面图像。",
+    "sources": [
+      "S040",
+      "S058"
+    ]
+  },
+  {
+    "id": "O59",
+    "label": "施莱默《三人芭蕾》图稿",
+    "label_orig": "Triadisches Ballett",
+    "type": "OBJ",
+    "period": "P7",
+    "desc": "施莱默，1922 起，人—空间—图的构型。",
+    "sources": [
+      "S059"
+    ]
+  },
+  {
+    "id": "O60",
+    "label": "阿尔伯斯《向方形致敬》系列",
+    "label_orig": "Homage to the Square",
+    "type": "OBJ",
+    "period": "P8",
+    "desc": "阿尔伯斯，1950 起，色彩关系的系统实验。",
+    "sources": [
+      "S051"
+    ]
+  },
+  {
+    "id": "I01",
+    "label": "佛罗伦萨大教堂工地",
+    "label_orig": "Opera del Duomo",
+    "type": "INS",
+    "period": "P1",
+    "desc": "布鲁内莱斯基穹顶的建造组织，透视实验的实践场。",
+    "sources": [
+      "S020"
+    ]
+  },
+  {
+    "id": "I02",
+    "label": "威尼斯印刷工坊",
+    "label_orig": "Venetian press",
+    "type": "INS",
+    "period": "P1",
+    "desc": "塞利奥、巴尔巴罗著作的印刷传播节点。",
+    "sources": [
+      "S007",
+      "S008"
+    ]
+  },
+  {
+    "id": "I03",
+    "label": "法兰西皇家绘画与雕塑学院",
+    "label_orig": "Académie royale",
+    "type": "INS",
+    "period": "P3",
+    "desc": "透视讲座制度化的核心机构。",
+    "sources": [
+      "S064"
+    ]
+  },
+  {
+    "id": "I04",
+    "label": "博洛尼亚美术学院",
+    "label_orig": "Accademia di Bologna",
+    "type": "INS",
+    "period": "P3",
+    "desc": "扎诺蒂透视教学的机构载体。",
+    "sources": [
+      "S021"
+    ]
+  },
+  {
+    "id": "I05",
+    "label": "《百科全书》编纂工程",
+    "label_orig": "Encyclopédie",
+    "type": "INS",
+    "period": "P3",
+    "desc": "知识分类与图版生产的工业化组织。",
+    "sources": [
+      "S024"
+    ]
+  },
+  {
+    "id": "I06",
+    "label": "巴黎综合理工学院",
+    "label_orig": "École polytechnique",
+    "type": "INS",
+    "period": "P4",
+    "desc": "1794 建校，画法几何的建制化母体。",
+    "sources": [
+      "S025",
+      "S067"
+    ]
+  },
+  {
+    "id": "I07",
+    "label": "巴黎桥梁公路学校",
+    "label_orig": "École des Ponts et Chaussées",
+    "type": "INS",
+    "period": "P4",
+    "desc": "工程制图与画法几何的应用端。",
+    "sources": [
+      "S067"
+    ]
+  },
+  {
+    "id": "I08",
+    "label": "德意志制造联盟",
+    "label_orig": "Deutscher Werkbund",
+    "type": "INS",
+    "period": "P6",
+    "desc": "1907 成立，标准化论战的制度场域。",
+    "sources": [
+      "S033"
+    ]
+  },
+  {
+    "id": "I09",
+    "label": "AEG 艺术顾问制度",
+    "label_orig": "AEG künstlerischer Beirat",
+    "type": "INS",
+    "period": "P6",
+    "desc": "1907 贝伦斯受任，企业设计制度的首创。",
+    "sources": [
+      "S035"
+    ]
+  },
+  {
+    "id": "I10",
+    "label": "魏玛国立包豪斯",
+    "label_orig": "Staatliches Bauhaus",
+    "type": "INS",
+    "period": "P7",
+    "desc": "1919 建校，1919–1925 魏玛期。",
+    "sources": [
+      "S040",
+      "S038"
+    ]
+  },
+  {
+    "id": "I11",
+    "label": "德绍包豪斯",
+    "label_orig": "Bauhaus Dessau",
+    "type": "INS",
+    "period": "P7",
+    "desc": "1925–1932 德绍期，Vorkurs 制度成熟。",
+    "sources": [
+      "S038",
+      "S050"
+    ]
+  },
+  {
+    "id": "I12",
+    "label": "包豪斯基础课程制度",
+    "label_orig": "Vorkurs-Institution",
+    "type": "INS",
+    "period": "P7",
+    "desc": "半年制预备课程的制度化设计。",
+    "sources": [
+      "S038",
+      "S041"
+    ]
+  },
+  {
+    "id": "I13",
+    "label": "包豪斯丛书",
+    "label_orig": "Bauhausbücher",
+    "type": "INS",
+    "period": "P7",
+    "desc": "1925–1930 的出版装置，知识的公共化。",
+    "sources": [
+      "S053"
+    ]
+  },
+  {
+    "id": "I14",
+    "label": "包豪斯舞台工作坊",
+    "label_orig": "Bühnenwerkstatt",
+    "type": "INS",
+    "period": "P7",
+    "desc": "施莱默主持，人—空间关系的实验场。",
+    "sources": [
+      "S059"
+    ]
+  },
+  {
+    "id": "I15",
+    "label": "新包豪斯/芝加哥设计学院",
+    "label_orig": "New Bauhaus / Institute of Design",
+    "type": "INS",
+    "period": "P8",
+    "desc": "1937 芝加哥创立，美国迁移的制度落点。",
+    "sources": [
+      "S045",
+      "S061"
+    ]
+  },
+  {
+    "id": "I16",
+    "label": "MoMA 建筑与设计部",
+    "label_orig": "MoMA Architecture & Design",
+    "type": "INS",
+    "period": "P8",
+    "desc": "1938 图录的策展机构，接受史的建构者。",
+    "sources": [
+      "S054"
+    ]
+  },
+  {
+    "id": "I17",
+    "label": "耶鲁大学艺术学院",
+    "label_orig": "Yale School of Art",
+    "type": "INS",
+    "period": "P8",
+    "desc": "阿尔伯斯 1950 起任教，色彩教学迁移。",
+    "sources": [
+      "S051"
+    ]
+  },
+  {
+    "id": "I18",
+    "label": "魏玛大公工艺美术学校",
+    "label_orig": "Grossherzogliche Kunstgewerbeschule",
+    "type": "INS",
+    "period": "P6",
+    "desc": "凡·德·威尔德主持，包豪斯的机构前身。",
+    "sources": [
+      "S056",
+      "S040"
+    ]
+  },
+  {
+    "id": "I19",
+    "label": "魏玛美术学院",
+    "label_orig": "Grossherzogliche Hochschule für bildende Kunst",
+    "type": "INS",
+    "period": "P6",
+    "desc": "1919 与工艺学校合并为包豪斯。",
+    "sources": [
+      "S056"
+    ]
+  },
+  {
+    "id": "I20",
+    "label": "德绍市",
+    "label_orig": "Stadt Dessau",
+    "type": "INS",
+    "period": "P7",
+    "desc": "1925 迁校的政治与经济条件。",
+    "sources": [
+      "S038"
+    ]
+  },
+  {
+    "id": "I21",
+    "label": "柏林包豪斯",
+    "label_orig": "Bauhaus Berlin",
+    "type": "INS",
+    "period": "P7",
+    "desc": "1932–1933 短命的末期机构。",
+    "sources": [
+      "S039"
+    ]
+  },
+  {
+    "id": "I22",
+    "label": "哈佛大学设计研究生院",
+    "label_orig": "Harvard GSD",
+    "type": "INS",
+    "period": "P8",
+    "desc": "格罗皮乌斯 1937 起任教，图学教学的美国建制。",
+    "sources": [
+      "S061",
+      "S063"
+    ]
+  },
+  {
+    "id": "I23",
+    "label": "黑山学院",
+    "label_orig": "Black Mountain College",
+    "type": "INS",
+    "period": "P8",
+    "desc": "阿尔伯斯 1933–1949，包豪斯基础的美国中转站。",
+    "sources": [
+      "S051",
+      "S061"
+    ]
+  },
+  {
+    "id": "I24",
+    "label": "乌尔姆设计学院",
+    "label_orig": "HfG Ulm",
+    "type": "INS",
+    "period": "P8",
+    "desc": "1953 创立，试图以科学化重建基础课。",
+    "sources": [
+      "S060",
+      "S062"
+    ]
+  },
+  {
+    "id": "I25",
+    "label": "芝加哥设计学院",
+    "label_orig": "Institute of Design Chicago",
+    "type": "INS",
+    "period": "P8",
+    "desc": "新包豪斯 1944 更名，设计通识的机构化。",
+    "sources": [
+      "S045"
+    ]
+  },
+  {
+    "id": "I26",
+    "label": "大英百科/钱伯斯出版传统",
+    "label_orig": "Chambers publishing",
+    "type": "INS",
+    "period": "P3",
+    "desc": "18世纪知识组织的出版网络。",
+    "sources": [
+      "S023"
+    ]
+  },
+  {
+    "id": "I27",
+    "label": "维也纳工艺美术博物馆学校",
+    "label_orig": "Kunstgewerbeschule Wien",
+    "type": "INS",
+    "period": "P6",
+    "desc": "中欧工艺教学改革节点。",
+    "sources": [
+      "S028",
+      "S032"
+    ]
+  }
+]

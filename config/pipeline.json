@@ -1,0 +1,13 @@
+{
+  "stages": ["ingest", "extract", "link", "verify", "export", "report"],
+  "boundary": {
+    "required_fields": ["title"],
+    "exclude_tags": []
+  },
+  "verification": {
+    "require_provenance": true,
+    "confidence_floor": 0.5
+  },
+  "export_formats": ["json", "csv", "graphml"],
+  "notes": "筛选边界、置信度阈值均可按专题调整，无需修改代码。"
+}

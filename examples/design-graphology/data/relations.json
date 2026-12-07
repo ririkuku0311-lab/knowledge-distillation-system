@@ -1,0 +1,4267 @@
+[
+  {
+    "head": "P01",
+    "rel": "INHERIT",
+    "tail": "P02",
+    "evidence": [
+      "S001",
+      "S016"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P02",
+    "rel": "INHERIT",
+    "tail": "P03",
+    "evidence": [
+      "S003"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P03",
+    "rel": "INHERIT",
+    "tail": "P08",
+    "evidence": [
+      "S008"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P01",
+    "rel": "INHERIT",
+    "tail": "P04",
+    "evidence": [
+      "S004",
+      "S016"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P05",
+    "rel": "INHERIT",
+    "tail": "P09",
+    "evidence": [
+      "S005",
+      "S009"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P07",
+    "rel": "INHERIT",
+    "tail": "P09",
+    "evidence": [
+      "S007",
+      "S009"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P10",
+    "rel": "INHERIT",
+    "tail": "P09",
+    "evidence": [
+      "S009"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P11",
+    "rel": "INHERIT",
+    "tail": "P12",
+    "evidence": [
+      "S010",
+      "S011"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P12",
+    "rel": "INHERIT",
+    "tail": "P14",
+    "evidence": [
+      "S011",
+      "S013"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P12",
+    "rel": "INHERIT",
+    "tail": "P17",
+    "evidence": [
+      "S011",
+      "S027"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P08",
+    "rel": "INHERIT",
+    "tail": "P18",
+    "evidence": [
+      "S008",
+      "S019"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P13",
+    "rel": "INHERIT",
+    "tail": "P21",
+    "evidence": [
+      "S012",
+      "S022"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P15",
+    "rel": "INHERIT",
+    "tail": "P25",
+    "evidence": [
+      "S014",
+      "S068"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P16",
+    "rel": "INHERIT",
+    "tail": "P25",
+    "evidence": [
+      "S015",
+      "S068"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P19",
+    "rel": "INHERIT",
+    "tail": "P20",
+    "evidence": [
+      "S020",
+      "S021"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P20",
+    "rel": "INHERIT",
+    "tail": "P21",
+    "evidence": [
+      "S021",
+      "S022"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P22",
+    "rel": "INHERIT",
+    "tail": "P23",
+    "evidence": [
+      "S023",
+      "S024"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P24",
+    "rel": "INHERIT",
+    "tail": "P23",
+    "evidence": [
+      "S024"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P25",
+    "rel": "INHERIT",
+    "tail": "P26",
+    "evidence": [
+      "S025",
+      "S068"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P25",
+    "rel": "INHERIT",
+    "tail": "P28",
+    "evidence": [
+      "S025",
+      "S017"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P26",
+    "rel": "INHERIT",
+    "tail": "P27",
+    "evidence": [
+      "S025",
+      "S026"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P29",
+    "rel": "INHERIT",
+    "tail": "P33",
+    "evidence": [
+      "S028",
+      "S037"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P30",
+    "rel": "INHERIT",
+    "tail": "P31",
+    "evidence": [
+      "S030",
+      "S029"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P31",
+    "rel": "INHERIT",
+    "tail": "P32",
+    "evidence": [
+      "S029",
+      "S036"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P31",
+    "rel": "INHERIT",
+    "tail": "P34",
+    "evidence": [
+      "S029",
+      "S032"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P32",
+    "rel": "INHERIT",
+    "tail": "P35",
+    "evidence": [
+      "S036",
+      "S034"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P33",
+    "rel": "INHERIT",
+    "tail": "P38",
+    "evidence": [
+      "S037",
+      "S047"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P34",
+    "rel": "INHERIT",
+    "tail": "P43",
+    "evidence": [
+      "S032",
+      "S040"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P35",
+    "rel": "INHERIT",
+    "tail": "P36",
+    "evidence": [
+      "S034",
+      "S056"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P36",
+    "rel": "INHERIT",
+    "tail": "P37",
+    "evidence": [
+      "S041",
+      "S043"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P36",
+    "rel": "INHERIT",
+    "tail": "P38",
+    "evidence": [
+      "S041",
+      "S047"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P36",
+    "rel": "INHERIT",
+    "tail": "P39",
+    "evidence": [
+      "S041",
+      "S048"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P37",
+    "rel": "INHERIT",
+    "tail": "P40",
+    "evidence": [
+      "S043",
+      "S050"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P39",
+    "rel": "INHERIT",
+    "tail": "P40",
+    "evidence": [
+      "S048",
+      "S050"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P38",
+    "rel": "INHERIT",
+    "tail": "P46",
+    "evidence": [
+      "S046",
+      "S065"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P40",
+    "rel": "INHERIT",
+    "tail": "P40",
+    "evidence": [
+      "S050",
+      "S051"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P43",
+    "rel": "INHERIT",
+    "tail": "P44",
+    "evidence": [
+      "S040",
+      "S054"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P43",
+    "rel": "INHERIT",
+    "tail": "P37",
+    "evidence": [
+      "S040",
+      "S043"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P37",
+    "rel": "INHERIT",
+    "tail": "P45",
+    "evidence": [
+      "S044",
+      "S057"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P41",
+    "rel": "INHERIT",
+    "tail": "P42",
+    "evidence": [
+      "S059"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P46",
+    "rel": "INHERIT",
+    "tail": "P47",
+    "evidence": [
+      "S065",
+      "S066"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P48",
+    "rel": "INHERIT",
+    "tail": "P47",
+    "evidence": [
+      "S064",
+      "S066"
+    ],
+    "confidence": "高",
+    "rel_label": "师承/继承"
+  },
+  {
+    "head": "P02",
+    "rel": "PROPOSE",
+    "tail": "C01",
+    "evidence": [
+      "S001"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P02",
+    "rel": "PROPOSE",
+    "tail": "C04",
+    "evidence": [
+      "S001"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P02",
+    "rel": "PROPOSE",
+    "tail": "C05",
+    "evidence": [
+      "S001"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P03",
+    "rel": "PROPOSE",
+    "tail": "C02",
+    "evidence": [
+      "S003"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P05",
+    "rel": "PROPOSE",
+    "tail": "C03",
+    "evidence": [
+      "S005"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P06",
+    "rel": "PROPOSE",
+    "tail": "C08",
+    "evidence": [
+      "S006"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P07",
+    "rel": "PROPOSE",
+    "tail": "C07",
+    "evidence": [
+      "S007"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P09",
+    "rel": "PROPOSE",
+    "tail": "C06",
+    "evidence": [
+      "S009"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P10",
+    "rel": "PROPOSE",
+    "tail": "C06",
+    "evidence": [
+      "S009"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P15",
+    "rel": "PROPOSE",
+    "tail": "C09",
+    "evidence": [
+      "S014"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P15",
+    "rel": "PROPOSE",
+    "tail": "C13",
+    "evidence": [
+      "S014",
+      "S018"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P16",
+    "rel": "PROPOSE",
+    "tail": "C10",
+    "evidence": [
+      "S015"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P17",
+    "rel": "PROPOSE",
+    "tail": "C11",
+    "evidence": [
+      "S027"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P18",
+    "rel": "PROPOSE",
+    "tail": "C12",
+    "evidence": [
+      "S019"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P22",
+    "rel": "PROPOSE",
+    "tail": "C15",
+    "evidence": [
+      "S023"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P24",
+    "rel": "PROPOSE",
+    "tail": "C17",
+    "evidence": [
+      "S024"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P25",
+    "rel": "PROPOSE",
+    "tail": "C18",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P25",
+    "rel": "PROPOSE",
+    "tail": "C19",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P27",
+    "rel": "PROPOSE",
+    "tail": "C21",
+    "evidence": [
+      "S026"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P27",
+    "rel": "PROPOSE",
+    "tail": "C22",
+    "evidence": [
+      "S026"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P34",
+    "rel": "PROPOSE",
+    "tail": "C23",
+    "evidence": [
+      "S033"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P34",
+    "rel": "PROPOSE",
+    "tail": "C24",
+    "evidence": [
+      "S033"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P32",
+    "rel": "PROPOSE",
+    "tail": "C25",
+    "evidence": [
+      "S036"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P33",
+    "rel": "PROPOSE",
+    "tail": "C26",
+    "evidence": [
+      "S037"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P43",
+    "rel": "PROPOSE",
+    "tail": "C27",
+    "evidence": [
+      "S040"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P36",
+    "rel": "PROPOSE",
+    "tail": "C28",
+    "evidence": [
+      "S041",
+      "S038"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P36",
+    "rel": "PROPOSE",
+    "tail": "C29",
+    "evidence": [
+      "S041"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P36",
+    "rel": "PROPOSE",
+    "tail": "C30",
+    "evidence": [
+      "S042"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P37",
+    "rel": "PROPOSE",
+    "tail": "C31",
+    "evidence": [
+      "S043"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P38",
+    "rel": "PROPOSE",
+    "tail": "C32",
+    "evidence": [
+      "S046"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P38",
+    "rel": "PROPOSE",
+    "tail": "C33",
+    "evidence": [
+      "S047"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P39",
+    "rel": "PROPOSE",
+    "tail": "C34",
+    "evidence": [
+      "S048",
+      "S049"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P40",
+    "rel": "PROPOSE",
+    "tail": "C35",
+    "evidence": [
+      "S050"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P40",
+    "rel": "PROPOSE",
+    "tail": "C36",
+    "evidence": [
+      "S051"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P37",
+    "rel": "PROPOSE",
+    "tail": "C37",
+    "evidence": [
+      "S044"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P37",
+    "rel": "PROPOSE",
+    "tail": "C38",
+    "evidence": [
+      "S045"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P46",
+    "rel": "PROPOSE",
+    "tail": "C39",
+    "evidence": [
+      "S065"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P47",
+    "rel": "PROPOSE",
+    "tail": "C40",
+    "evidence": [
+      "S066"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P48",
+    "rel": "PROPOSE",
+    "tail": "C14",
+    "evidence": [
+      "S064"
+    ],
+    "confidence": "高",
+    "rel_label": "提出/阐释"
+  },
+  {
+    "head": "P02",
+    "rel": "CITE",
+    "tail": "O01",
+    "evidence": [
+      "S001"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P02",
+    "rel": "CITE",
+    "tail": "O02",
+    "evidence": [
+      "S002"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P03",
+    "rel": "CITE",
+    "tail": "O03",
+    "evidence": [
+      "S003"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P04",
+    "rel": "CITE",
+    "tail": "O04",
+    "evidence": [
+      "S004"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P05",
+    "rel": "CITE",
+    "tail": "O05",
+    "evidence": [
+      "S005"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P06",
+    "rel": "CITE",
+    "tail": "O06",
+    "evidence": [
+      "S006"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P07",
+    "rel": "CITE",
+    "tail": "O07",
+    "evidence": [
+      "S007"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P08",
+    "rel": "CITE",
+    "tail": "O08",
+    "evidence": [
+      "S008"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P09",
+    "rel": "CITE",
+    "tail": "O09",
+    "evidence": [
+      "S009"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P10",
+    "rel": "CITE",
+    "tail": "O09",
+    "evidence": [
+      "S009"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P11",
+    "rel": "CITE",
+    "tail": "O10",
+    "evidence": [
+      "S010"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P12",
+    "rel": "CITE",
+    "tail": "O11",
+    "evidence": [
+      "S011"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P13",
+    "rel": "CITE",
+    "tail": "O12",
+    "evidence": [
+      "S012"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P15",
+    "rel": "CITE",
+    "tail": "O13",
+    "evidence": [
+      "S014"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P17",
+    "rel": "CITE",
+    "tail": "O14",
+    "evidence": [
+      "S027"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P18",
+    "rel": "CITE",
+    "tail": "O15",
+    "evidence": [
+      "S019"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P21",
+    "rel": "CITE",
+    "tail": "O16",
+    "evidence": [
+      "S022"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P22",
+    "rel": "CITE",
+    "tail": "O17",
+    "evidence": [
+      "S023"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P19",
+    "rel": "CITE",
+    "tail": "O18",
+    "evidence": [
+      "S020"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P23",
+    "rel": "CITE",
+    "tail": "O19",
+    "evidence": [
+      "S024"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P25",
+    "rel": "CITE",
+    "tail": "O20",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P26",
+    "rel": "CITE",
+    "tail": "O21",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P27",
+    "rel": "CITE",
+    "tail": "O22",
+    "evidence": [
+      "S026"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P28",
+    "rel": "CITE",
+    "tail": "O23",
+    "evidence": [
+      "S017"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P30",
+    "rel": "CITE",
+    "tail": "O24",
+    "evidence": [
+      "S030"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P31",
+    "rel": "CITE",
+    "tail": "O25",
+    "evidence": [
+      "S029"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P32",
+    "rel": "CITE",
+    "tail": "O26",
+    "evidence": [
+      "S036"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P33",
+    "rel": "CITE",
+    "tail": "O27",
+    "evidence": [
+      "S037"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P34",
+    "rel": "CITE",
+    "tail": "O28",
+    "evidence": [
+      "S032"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P35",
+    "rel": "CITE",
+    "tail": "O29",
+    "evidence": [
+      "S035"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P34",
+    "rel": "CITE",
+    "tail": "O30",
+    "evidence": [
+      "S033"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P43",
+    "rel": "CITE",
+    "tail": "O31",
+    "evidence": [
+      "S040"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P36",
+    "rel": "CITE",
+    "tail": "O32",
+    "evidence": [
+      "S041"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P38",
+    "rel": "CITE",
+    "tail": "O33",
+    "evidence": [
+      "S046"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P39",
+    "rel": "CITE",
+    "tail": "O34",
+    "evidence": [
+      "S048"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P37",
+    "rel": "CITE",
+    "tail": "O35",
+    "evidence": [
+      "S043"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P41",
+    "rel": "CITE",
+    "tail": "O36",
+    "evidence": [
+      "S059"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P42",
+    "rel": "CITE",
+    "tail": "O36",
+    "evidence": [
+      "S059"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P40",
+    "rel": "CITE",
+    "tail": "O37",
+    "evidence": [
+      "S050"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P43",
+    "rel": "CITE",
+    "tail": "O38",
+    "evidence": [
+      "S053"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P37",
+    "rel": "CITE",
+    "tail": "O39",
+    "evidence": [
+      "S044"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P37",
+    "rel": "CITE",
+    "tail": "O40",
+    "evidence": [
+      "S045"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P40",
+    "rel": "CITE",
+    "tail": "O41",
+    "evidence": [
+      "S051"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P44",
+    "rel": "CITE",
+    "tail": "O42",
+    "evidence": [
+      "S054"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P46",
+    "rel": "CITE",
+    "tail": "O43",
+    "evidence": [
+      "S065"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "P47",
+    "rel": "CITE",
+    "tail": "O44",
+    "evidence": [
+      "S066"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O08",
+    "rel": "CITE",
+    "tail": "O03",
+    "evidence": [
+      "S008"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O09",
+    "rel": "CITE",
+    "tail": "O01",
+    "evidence": [
+      "S009"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O11",
+    "rel": "CITE",
+    "tail": "O03",
+    "evidence": [
+      "S011"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O14",
+    "rel": "CITE",
+    "tail": "O01",
+    "evidence": [
+      "S027"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O15",
+    "rel": "CITE",
+    "tail": "O01",
+    "evidence": [
+      "S019"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O15",
+    "rel": "CITE",
+    "tail": "O11",
+    "evidence": [
+      "S019"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O16",
+    "rel": "CITE",
+    "tail": "O09",
+    "evidence": [
+      "S022"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O17",
+    "rel": "CITE",
+    "tail": "O01",
+    "evidence": [
+      "S023"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O19",
+    "rel": "CITE",
+    "tail": "O17",
+    "evidence": [
+      "S024"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O21",
+    "rel": "CITE",
+    "tail": "O20",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O21",
+    "rel": "CITE",
+    "tail": "O15",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O23",
+    "rel": "CITE",
+    "tail": "O20",
+    "evidence": [
+      "S017"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O22",
+    "rel": "CITE",
+    "tail": "O21",
+    "evidence": [
+      "S026"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O28",
+    "rel": "CITE",
+    "tail": "O25",
+    "evidence": [
+      "S032"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O30",
+    "rel": "CITE",
+    "tail": "O28",
+    "evidence": [
+      "S033"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O32",
+    "rel": "CITE",
+    "tail": "O31",
+    "evidence": [
+      "S041"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O35",
+    "rel": "CITE",
+    "tail": "O33",
+    "evidence": [
+      "S043"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O39",
+    "rel": "CITE",
+    "tail": "O35",
+    "evidence": [
+      "S044"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O44",
+    "rel": "CITE",
+    "tail": "O43",
+    "evidence": [
+      "S066"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O43",
+    "rel": "CITE",
+    "tail": "O20",
+    "evidence": [
+      "S065"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "O42",
+    "rel": "CITE",
+    "tail": "O38",
+    "evidence": [
+      "S054"
+    ],
+    "confidence": "高",
+    "rel_label": "著录/引证"
+  },
+  {
+    "head": "C01",
+    "rel": "EVOLVE",
+    "tail": "C05",
+    "evidence": [
+      "S001"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C01",
+    "rel": "EVOLVE",
+    "tail": "C02",
+    "evidence": [
+      "S001",
+      "S003"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C02",
+    "rel": "EVOLVE",
+    "tail": "C06",
+    "evidence": [
+      "S003",
+      "S009"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C03",
+    "rel": "EVOLVE",
+    "tail": "C06",
+    "evidence": [
+      "S005",
+      "S009"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C08",
+    "rel": "EVOLVE",
+    "tail": "C13",
+    "evidence": [
+      "S006",
+      "S014"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C09",
+    "rel": "EVOLVE",
+    "tail": "C18",
+    "evidence": [
+      "S014",
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C10",
+    "rel": "EVOLVE",
+    "tail": "C19",
+    "evidence": [
+      "S015",
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C18",
+    "rel": "EVOLVE",
+    "tail": "C20",
+    "evidence": [
+      "S025",
+      "S067"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C19",
+    "rel": "EVOLVE",
+    "tail": "C20",
+    "evidence": [
+      "S025",
+      "S067"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C21",
+    "rel": "EVOLVE",
+    "tail": "C22",
+    "evidence": [
+      "S026"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C14",
+    "rel": "EVOLVE",
+    "tail": "C28",
+    "evidence": [
+      "S064",
+      "S038"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C16",
+    "rel": "EVOLVE",
+    "tail": "C29",
+    "evidence": [
+      "S024",
+      "S041"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C26",
+    "rel": "EVOLVE",
+    "tail": "C31",
+    "evidence": [
+      "S037",
+      "S043"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C26",
+    "rel": "EVOLVE",
+    "tail": "C32",
+    "evidence": [
+      "S037",
+      "S046"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C28",
+    "rel": "EVOLVE",
+    "tail": "C29",
+    "evidence": [
+      "S041",
+      "S043"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C29",
+    "rel": "EVOLVE",
+    "tail": "C35",
+    "evidence": [
+      "S041",
+      "S050"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C30",
+    "rel": "EVOLVE",
+    "tail": "C36",
+    "evidence": [
+      "S042",
+      "S051"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C31",
+    "rel": "EVOLVE",
+    "tail": "C37",
+    "evidence": [
+      "S043",
+      "S044"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C35",
+    "rel": "EVOLVE",
+    "tail": "C36",
+    "evidence": [
+      "S050",
+      "S051"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C28",
+    "rel": "EVOLVE",
+    "tail": "C38",
+    "evidence": [
+      "S038",
+      "S045"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C37",
+    "rel": "EVOLVE",
+    "tail": "C38",
+    "evidence": [
+      "S044",
+      "S045"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C18",
+    "rel": "EVOLVE",
+    "tail": "C39",
+    "evidence": [
+      "S025",
+      "S065"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C28",
+    "rel": "EVOLVE",
+    "tail": "C39",
+    "evidence": [
+      "S038",
+      "S065"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "C01",
+    "rel": "EVOLVE",
+    "tail": "C40",
+    "evidence": [
+      "S001",
+      "S066"
+    ],
+    "confidence": "高",
+    "rel_label": "演变/转化"
+  },
+  {
+    "head": "P30",
+    "rel": "CRITIQUE",
+    "tail": "C12",
+    "evidence": [
+      "S030",
+      "S019"
+    ],
+    "confidence": "高",
+    "rel_label": "批评/回应"
+  },
+  {
+    "head": "P30",
+    "rel": "CRITIQUE",
+    "tail": "C16",
+    "evidence": [
+      "S030",
+      "S024"
+    ],
+    "confidence": "高",
+    "rel_label": "批评/回应"
+  },
+  {
+    "head": "P33",
+    "rel": "CRITIQUE",
+    "tail": "C10",
+    "evidence": [
+      "S037",
+      "S015"
+    ],
+    "confidence": "高",
+    "rel_label": "批评/回应"
+  },
+  {
+    "head": "P34",
+    "rel": "CRITIQUE",
+    "tail": "C24",
+    "evidence": [
+      "S033"
+    ],
+    "confidence": "高",
+    "rel_label": "批评/回应"
+  },
+  {
+    "head": "P31",
+    "rel": "CRITIQUE",
+    "tail": "C20",
+    "evidence": [
+      "S029",
+      "S067"
+    ],
+    "confidence": "高",
+    "rel_label": "批评/回应"
+  },
+  {
+    "head": "P36",
+    "rel": "CRITIQUE",
+    "tail": "C31",
+    "evidence": [
+      "S041",
+      "S043"
+    ],
+    "confidence": "高",
+    "rel_label": "批评/回应"
+  },
+  {
+    "head": "P37",
+    "rel": "CRITIQUE",
+    "tail": "C30",
+    "evidence": [
+      "S043",
+      "S042"
+    ],
+    "confidence": "高",
+    "rel_label": "批评/回应"
+  },
+  {
+    "head": "P40",
+    "rel": "CRITIQUE",
+    "tail": "C30",
+    "evidence": [
+      "S050",
+      "S042"
+    ],
+    "confidence": "高",
+    "rel_label": "批评/回应"
+  },
+  {
+    "head": "P43",
+    "rel": "CRITIQUE",
+    "tail": "C27",
+    "evidence": [
+      "S052",
+      "S040"
+    ],
+    "confidence": "高",
+    "rel_label": "批评/回应"
+  },
+  {
+    "head": "P47",
+    "rel": "CRITIQUE",
+    "tail": "C39",
+    "evidence": [
+      "S066",
+      "S065"
+    ],
+    "confidence": "高",
+    "rel_label": "批评/回应"
+  },
+  {
+    "head": "P45",
+    "rel": "CRITIQUE",
+    "tail": "C27",
+    "evidence": [
+      "S057",
+      "S062"
+    ],
+    "confidence": "高",
+    "rel_label": "批评/回应"
+  },
+  {
+    "head": "I01",
+    "rel": "HOST",
+    "tail": "P01",
+    "evidence": [
+      "S020"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I02",
+    "rel": "HOST",
+    "tail": "P07",
+    "evidence": [
+      "S007"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I02",
+    "rel": "HOST",
+    "tail": "P08",
+    "evidence": [
+      "S008"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I03",
+    "rel": "HOST",
+    "tail": "C14",
+    "evidence": [
+      "S064"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I04",
+    "rel": "HOST",
+    "tail": "P20",
+    "evidence": [
+      "S021"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I05",
+    "rel": "HOST",
+    "tail": "P23",
+    "evidence": [
+      "S024"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I05",
+    "rel": "HOST",
+    "tail": "C16",
+    "evidence": [
+      "S024"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I06",
+    "rel": "HOST",
+    "tail": "P25",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I06",
+    "rel": "HOST",
+    "tail": "C18",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I07",
+    "rel": "HOST",
+    "tail": "C20",
+    "evidence": [
+      "S067"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I08",
+    "rel": "HOST",
+    "tail": "C23",
+    "evidence": [
+      "S033"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I09",
+    "rel": "HOST",
+    "tail": "P35",
+    "evidence": [
+      "S035"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I10",
+    "rel": "HOST",
+    "tail": "P43",
+    "evidence": [
+      "S040"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I10",
+    "rel": "HOST",
+    "tail": "C27",
+    "evidence": [
+      "S040"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I11",
+    "rel": "HOST",
+    "tail": "C28",
+    "evidence": [
+      "S038"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I12",
+    "rel": "HOST",
+    "tail": "P36",
+    "evidence": [
+      "S041"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I12",
+    "rel": "HOST",
+    "tail": "P37",
+    "evidence": [
+      "S043"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I12",
+    "rel": "HOST",
+    "tail": "P40",
+    "evidence": [
+      "S050"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I13",
+    "rel": "HOST",
+    "tail": "O38",
+    "evidence": [
+      "S053"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I13",
+    "rel": "HOST",
+    "tail": "O33",
+    "evidence": [
+      "S053"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I14",
+    "rel": "HOST",
+    "tail": "P41",
+    "evidence": [
+      "S059"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I15",
+    "rel": "HOST",
+    "tail": "P37",
+    "evidence": [
+      "S045"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I15",
+    "rel": "HOST",
+    "tail": "C38",
+    "evidence": [
+      "S045"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I16",
+    "rel": "HOST",
+    "tail": "O42",
+    "evidence": [
+      "S054"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I17",
+    "rel": "HOST",
+    "tail": "P40",
+    "evidence": [
+      "S051"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "I17",
+    "rel": "HOST",
+    "tail": "C36",
+    "evidence": [
+      "S051"
+    ],
+    "confidence": "高",
+    "rel_label": "制度承载"
+  },
+  {
+    "head": "C01",
+    "rel": "SHARE_TECH",
+    "tail": "C09",
+    "evidence": [
+      "S001",
+      "S014"
+    ],
+    "confidence": "高",
+    "rel_label": "技术同源"
+  },
+  {
+    "head": "C13",
+    "rel": "SHARE_TECH",
+    "tail": "C19",
+    "evidence": [
+      "S014",
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "技术同源"
+  },
+  {
+    "head": "C05",
+    "rel": "SHARE_TECH",
+    "tail": "C18",
+    "evidence": [
+      "S003",
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "技术同源"
+  },
+  {
+    "head": "C20",
+    "rel": "SHARE_TECH",
+    "tail": "C35",
+    "evidence": [
+      "S067",
+      "S050"
+    ],
+    "confidence": "高",
+    "rel_label": "技术同源"
+  },
+  {
+    "head": "C07",
+    "rel": "SHARE_TECH",
+    "tail": "C12",
+    "evidence": [
+      "S007",
+      "S019"
+    ],
+    "confidence": "高",
+    "rel_label": "技术同源"
+  },
+  {
+    "head": "O06",
+    "rel": "SHARE_TECH",
+    "tail": "O15",
+    "evidence": [
+      "S006",
+      "S019"
+    ],
+    "confidence": "高",
+    "rel_label": "技术同源"
+  },
+  {
+    "head": "O31",
+    "rel": "SHARE_TECH",
+    "tail": "O37",
+    "evidence": [
+      "S040",
+      "S050"
+    ],
+    "confidence": "高",
+    "rel_label": "技术同源"
+  },
+  {
+    "head": "P18",
+    "rel": "MIGRATE",
+    "tail": "I05",
+    "evidence": [
+      "S019",
+      "S024"
+    ],
+    "confidence": "高",
+    "rel_label": "跨域迁移"
+  },
+  {
+    "head": "C14",
+    "rel": "MIGRATE",
+    "tail": "C28",
+    "evidence": [
+      "S064",
+      "S038"
+    ],
+    "confidence": "高",
+    "rel_label": "跨域迁移"
+  },
+  {
+    "head": "C18",
+    "rel": "MIGRATE",
+    "tail": "C31",
+    "evidence": [
+      "S025",
+      "S043"
+    ],
+    "confidence": "高",
+    "rel_label": "跨域迁移"
+  },
+  {
+    "head": "C29",
+    "rel": "MIGRATE",
+    "tail": "C35",
+    "evidence": [
+      "S041",
+      "S050"
+    ],
+    "confidence": "高",
+    "rel_label": "跨域迁移"
+  },
+  {
+    "head": "P37",
+    "rel": "MIGRATE",
+    "tail": "I15",
+    "evidence": [
+      "S044",
+      "S045"
+    ],
+    "confidence": "高",
+    "rel_label": "跨域迁移"
+  },
+  {
+    "head": "P40",
+    "rel": "MIGRATE",
+    "tail": "I17",
+    "evidence": [
+      "S051"
+    ],
+    "confidence": "高",
+    "rel_label": "跨域迁移"
+  },
+  {
+    "head": "C23",
+    "rel": "MIGRATE",
+    "tail": "C28",
+    "evidence": [
+      "S033",
+      "S038"
+    ],
+    "confidence": "高",
+    "rel_label": "跨域迁移"
+  },
+  {
+    "head": "O35",
+    "rel": "MIGRATE",
+    "tail": "O39",
+    "evidence": [
+      "S043",
+      "S044"
+    ],
+    "confidence": "高",
+    "rel_label": "跨域迁移"
+  },
+  {
+    "head": "O01",
+    "rel": "INTERTEXT",
+    "tail": "O03",
+    "evidence": [
+      "S001",
+      "S003"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O03",
+    "rel": "INTERTEXT",
+    "tail": "O11",
+    "evidence": [
+      "S003",
+      "S011"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O09",
+    "rel": "INTERTEXT",
+    "tail": "O16",
+    "evidence": [
+      "S009",
+      "S022"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O17",
+    "rel": "INTERTEXT",
+    "tail": "O19",
+    "evidence": [
+      "S023",
+      "S024"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O20",
+    "rel": "INTERTEXT",
+    "tail": "O21",
+    "evidence": [
+      "S020",
+      "S025"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O24",
+    "rel": "INTERTEXT",
+    "tail": "O25",
+    "evidence": [
+      "S030",
+      "S029"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O26",
+    "rel": "INTERTEXT",
+    "tail": "O27",
+    "evidence": [
+      "S036",
+      "S037"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O28",
+    "rel": "INTERTEXT",
+    "tail": "O30",
+    "evidence": [
+      "S032",
+      "S033"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O32",
+    "rel": "INTERTEXT",
+    "tail": "O33",
+    "evidence": [
+      "S041",
+      "S046"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O33",
+    "rel": "INTERTEXT",
+    "tail": "O34",
+    "evidence": [
+      "S046",
+      "S048"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O34",
+    "rel": "INTERTEXT",
+    "tail": "O35",
+    "evidence": [
+      "S048",
+      "S043"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O37",
+    "rel": "INTERTEXT",
+    "tail": "O41",
+    "evidence": [
+      "S050",
+      "S051"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O42",
+    "rel": "INTERTEXT",
+    "tail": "O44",
+    "evidence": [
+      "S054",
+      "S066"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "O21",
+    "rel": "INTERTEXT",
+    "tail": "O23",
+    "evidence": [
+      "S025",
+      "S017"
+    ],
+    "confidence": "高",
+    "rel_label": "互文对照"
+  },
+  {
+    "head": "P49",
+    "rel": "PROPOSE",
+    "tail": "C41",
+    "evidence": [
+      "S002"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P49",
+    "rel": "PROPOSE",
+    "tail": "C42",
+    "evidence": [
+      "S002"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P49",
+    "rel": "PROPOSE",
+    "tail": "C43",
+    "evidence": [
+      "S002"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P50",
+    "rel": "PROPOSE",
+    "tail": "C47",
+    "evidence": [
+      "S011"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P02",
+    "rel": "CITE",
+    "tail": "O45",
+    "evidence": [
+      "S002"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P49",
+    "rel": "CITE",
+    "tail": "O45",
+    "evidence": [
+      "S002"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P78",
+    "rel": "PROPOSE",
+    "tail": "C44",
+    "evidence": [
+      "S003"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P78",
+    "rel": "CITE",
+    "tail": "O46",
+    "evidence": [
+      "S003"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P50",
+    "rel": "CITE",
+    "tail": "O47",
+    "evidence": [
+      "S011"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P78",
+    "rel": "INHERIT",
+    "tail": "P03",
+    "evidence": [
+      "S003"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P49",
+    "rel": "INHERIT",
+    "tail": "P02",
+    "evidence": [
+      "S002"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P76",
+    "rel": "PROPOSE",
+    "tail": "C45",
+    "evidence": [
+      "S010",
+      "S028"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P76",
+    "rel": "INHERIT",
+    "tail": "P11",
+    "evidence": [
+      "S010"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P75",
+    "rel": "INHERIT",
+    "tail": "P11",
+    "evidence": [
+      "S010"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P75",
+    "rel": "INHERIT",
+    "tail": "P20",
+    "evidence": [
+      "S021"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P77",
+    "rel": "PROPOSE",
+    "tail": "C46",
+    "evidence": [
+      "S022",
+      "S064"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P77",
+    "rel": "INHERIT",
+    "tail": "P21",
+    "evidence": [
+      "S022"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P49",
+    "rel": "INHERIT",
+    "tail": "P08",
+    "evidence": [
+      "S008"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C41",
+    "rel": "EVOLVE",
+    "tail": "C63",
+    "evidence": [
+      "S002",
+      "S019"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C42",
+    "rel": "EVOLVE",
+    "tail": "C50",
+    "evidence": [
+      "S002",
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C43",
+    "rel": "EVOLVE",
+    "tail": "C60",
+    "evidence": [
+      "S002",
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C45",
+    "rel": "EVOLVE",
+    "tail": "C59",
+    "evidence": [
+      "S010",
+      "S040"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P14",
+    "rel": "PROPOSE",
+    "tail": "C48",
+    "evidence": [
+      "S013"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P18",
+    "rel": "PROPOSE",
+    "tail": "C48",
+    "evidence": [
+      "S019"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C47",
+    "rel": "EVOLVE",
+    "tail": "C48",
+    "evidence": [
+      "S011",
+      "S013"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C48",
+    "rel": "EVOLVE",
+    "tail": "C37",
+    "evidence": [
+      "S013",
+      "S044"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P51",
+    "rel": "INHERIT",
+    "tail": "P12",
+    "evidence": [
+      "S011"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P52",
+    "rel": "INHERIT",
+    "tail": "P12",
+    "evidence": [
+      "S011"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P52",
+    "rel": "INHERIT",
+    "tail": "P14",
+    "evidence": [
+      "S013"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P51",
+    "rel": "CITE",
+    "tail": "O11",
+    "evidence": [
+      "S011"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P14",
+    "rel": "CITE",
+    "tail": "O48",
+    "evidence": [
+      "S013"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P52",
+    "rel": "MIGRATE",
+    "tail": "P17",
+    "evidence": [
+      "S013",
+      "S027"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C09",
+    "rel": "EVOLVE",
+    "tail": "C71",
+    "evidence": [
+      "S014",
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C13",
+    "rel": "EVOLVE",
+    "tail": "C49",
+    "evidence": [
+      "S014",
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P56",
+    "rel": "PROPOSE",
+    "tail": "C51",
+    "evidence": [
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P56",
+    "rel": "PROPOSE",
+    "tail": "C73",
+    "evidence": [
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P56",
+    "rel": "INHERIT",
+    "tail": "P25",
+    "evidence": [
+      "S067",
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P56",
+    "rel": "CITE",
+    "tail": "O20",
+    "evidence": [
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P55",
+    "rel": "PROPOSE",
+    "tail": "C49",
+    "evidence": [
+      "S067",
+      "S063"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P55",
+    "rel": "CITE",
+    "tail": "O52",
+    "evidence": [
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P57",
+    "rel": "PROPOSE",
+    "tail": "C52",
+    "evidence": [
+      "S032",
+      "S036"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P57",
+    "rel": "INHERIT",
+    "tail": "P30",
+    "evidence": [
+      "S030",
+      "S032"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P57",
+    "rel": "INHERIT",
+    "tail": "P31",
+    "evidence": [
+      "S029",
+      "S032"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P57",
+    "rel": "CITE",
+    "tail": "O24",
+    "evidence": [
+      "S030"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C49",
+    "rel": "EVOLVE",
+    "tail": "C62",
+    "evidence": [
+      "S067",
+      "S063"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C50",
+    "rel": "EVOLVE",
+    "tail": "C57",
+    "evidence": [
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C18",
+    "rel": "EVOLVE",
+    "tail": "C49",
+    "evidence": [
+      "S025",
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C19",
+    "rel": "EVOLVE",
+    "tail": "C50",
+    "evidence": [
+      "S025",
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C20",
+    "rel": "EVOLVE",
+    "tail": "C57",
+    "evidence": [
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C20",
+    "rel": "EVOLVE",
+    "tail": "C58",
+    "evidence": [
+      "S067",
+      "S033"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C73",
+    "rel": "EVOLVE",
+    "tail": "C65",
+    "evidence": [
+      "S067",
+      "S024"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P23",
+    "rel": "PROPOSE",
+    "tail": "C65",
+    "evidence": [
+      "S024"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P23",
+    "rel": "PROPOSE",
+    "tail": "C66",
+    "evidence": [
+      "S024"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P24",
+    "rel": "EVOLVE",
+    "tail": "C17",
+    "evidence": [
+      "S024"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P18",
+    "rel": "PROPOSE",
+    "tail": "C66",
+    "evidence": [
+      "S019"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P26",
+    "rel": "CRITIQUE",
+    "tail": "P25",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P27",
+    "rel": "CRITIQUE",
+    "tail": "P26",
+    "evidence": [
+      "S026",
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P54",
+    "rel": "INHERIT",
+    "tail": "P26",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P54",
+    "rel": "CITE",
+    "tail": "O21",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P71",
+    "rel": "INHERIT",
+    "tail": "P26",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P30",
+    "rel": "PROPOSE",
+    "tail": "C53",
+    "evidence": [
+      "S030"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P59",
+    "rel": "PROPOSE",
+    "tail": "C53",
+    "evidence": [
+      "S028",
+      "S029"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P59",
+    "rel": "CITE",
+    "tail": "O50",
+    "evidence": [
+      "S028"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P59",
+    "rel": "INHERIT",
+    "tail": "P31",
+    "evidence": [
+      "S029",
+      "S028"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P58",
+    "rel": "PROPOSE",
+    "tail": "C24",
+    "evidence": [
+      "S033",
+      "S028"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P58",
+    "rel": "CITE",
+    "tail": "O51",
+    "evidence": [
+      "S028"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P34",
+    "rel": "INHERIT",
+    "tail": "P58",
+    "evidence": [
+      "S033",
+      "S028"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P34",
+    "rel": "PROPOSE",
+    "tail": "C58",
+    "evidence": [
+      "S033"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P34",
+    "rel": "CRITIQUE",
+    "tail": "P31",
+    "evidence": [
+      "S033",
+      "S032"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P31",
+    "rel": "CRITIQUE",
+    "tail": "P59",
+    "evidence": [
+      "S029",
+      "S028"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P60",
+    "rel": "INHERIT",
+    "tail": "P31",
+    "evidence": [
+      "S029",
+      "S056"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P60",
+    "rel": "INHERIT",
+    "tail": "P43",
+    "evidence": [
+      "S056",
+      "S040"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P61",
+    "rel": "INHERIT",
+    "tail": "P43",
+    "evidence": [
+      "S056",
+      "S057"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P61",
+    "rel": "CRITIQUE",
+    "tail": "O31",
+    "evidence": [
+      "S056"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P61",
+    "rel": "CITE",
+    "tail": "O31",
+    "evidence": [
+      "S056"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P35",
+    "rel": "INHERIT",
+    "tail": "P30",
+    "evidence": [
+      "S030",
+      "S034"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P35",
+    "rel": "CITE",
+    "tail": "O49",
+    "evidence": [
+      "S035"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P43",
+    "rel": "INHERIT",
+    "tail": "P35",
+    "evidence": [
+      "S034",
+      "S040"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P36",
+    "rel": "INHERIT",
+    "tail": "P33",
+    "evidence": [
+      "S037",
+      "S041"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P32",
+    "rel": "PROPOSE",
+    "tail": "C74",
+    "evidence": [
+      "S036"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P27",
+    "rel": "PROPOSE",
+    "tail": "C74",
+    "evidence": [
+      "S026"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C25",
+    "rel": "EVOLVE",
+    "tail": "C74",
+    "evidence": [
+      "S036"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P62",
+    "rel": "CRITIQUE",
+    "tail": "C27",
+    "evidence": [
+      "S038",
+      "S039"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P62",
+    "rel": "PROPOSE",
+    "tail": "C58",
+    "evidence": [
+      "S038"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P62",
+    "rel": "INHERIT",
+    "tail": "P37",
+    "evidence": [
+      "S038",
+      "S043"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P63",
+    "rel": "INHERIT",
+    "tail": "P43",
+    "evidence": [
+      "S039",
+      "S038"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P63",
+    "rel": "CRITIQUE",
+    "tail": "P62",
+    "evidence": [
+      "S039"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P64",
+    "rel": "INHERIT",
+    "tail": "P37",
+    "evidence": [
+      "S038",
+      "S043"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P65",
+    "rel": "PROPOSE",
+    "tail": "C56",
+    "evidence": [
+      "S038",
+      "S050"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P65",
+    "rel": "INHERIT",
+    "tail": "P40",
+    "evidence": [
+      "S050",
+      "S038"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P66",
+    "rel": "INHERIT",
+    "tail": "P29",
+    "evidence": [
+      "S055",
+      "S028"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P69",
+    "rel": "CITE",
+    "tail": "O53",
+    "evidence": [
+      "S058",
+      "S053"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P43",
+    "rel": "CITE",
+    "tail": "O53",
+    "evidence": [
+      "S053"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P36",
+    "rel": "PROPOSE",
+    "tail": "C59",
+    "evidence": [
+      "S041"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P37",
+    "rel": "PROPOSE",
+    "tail": "C59",
+    "evidence": [
+      "S043"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P39",
+    "rel": "PROPOSE",
+    "tail": "C59",
+    "evidence": [
+      "S048"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P37",
+    "rel": "PROPOSE",
+    "tail": "C72",
+    "evidence": [
+      "S043",
+      "S044"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P40",
+    "rel": "PROPOSE",
+    "tail": "C72",
+    "evidence": [
+      "S050"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P36",
+    "rel": "PROPOSE",
+    "tail": "C72",
+    "evidence": [
+      "S041"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P41",
+    "rel": "CITE",
+    "tail": "O59",
+    "evidence": [
+      "S059"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P41",
+    "rel": "PROPOSE",
+    "tail": "C61",
+    "evidence": [
+      "S059"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P43",
+    "rel": "CITE",
+    "tail": "O58",
+    "evidence": [
+      "S040"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C56",
+    "rel": "EVOLVE",
+    "tail": "C36",
+    "evidence": [
+      "S050",
+      "S051"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C31",
+    "rel": "EVOLVE",
+    "tail": "C55",
+    "evidence": [
+      "S043",
+      "S045"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C37",
+    "rel": "EVOLVE",
+    "tail": "C55",
+    "evidence": [
+      "S044",
+      "S045"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C72",
+    "rel": "EVOLVE",
+    "tail": "C38",
+    "evidence": [
+      "S043",
+      "S045"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P43",
+    "rel": "MIGRATE",
+    "tail": "I22",
+    "evidence": [
+      "S061",
+      "S063"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P40",
+    "rel": "MIGRATE",
+    "tail": "I23",
+    "evidence": [
+      "S051",
+      "S061"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P68",
+    "rel": "INHERIT",
+    "tail": "P37",
+    "evidence": [
+      "S045",
+      "S044"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P68",
+    "rel": "PROPOSE",
+    "tail": "C55",
+    "evidence": [
+      "S045",
+      "S044"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P68",
+    "rel": "CITE",
+    "tail": "O54",
+    "evidence": [
+      "S045"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P67",
+    "rel": "PROPOSE",
+    "tail": "C61",
+    "evidence": [
+      "S061",
+      "S054"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P70",
+    "rel": "INHERIT",
+    "tail": "P37",
+    "evidence": [
+      "S057",
+      "S060"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P37",
+    "rel": "MIGRATE",
+    "tail": "I25",
+    "evidence": [
+      "S045",
+      "S061"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P44",
+    "rel": "CITE",
+    "tail": "O53",
+    "evidence": [
+      "S054"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P79",
+    "rel": "PROPOSE",
+    "tail": "C62",
+    "evidence": [
+      "S063",
+      "S065"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P79",
+    "rel": "CITE",
+    "tail": "O55",
+    "evidence": [
+      "S063"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P80",
+    "rel": "PROPOSE",
+    "tail": "C54",
+    "evidence": [
+      "S063",
+      "S060"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P80",
+    "rel": "CITE",
+    "tail": "O56",
+    "evidence": [
+      "S063"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P79",
+    "rel": "INHERIT",
+    "tail": "P35",
+    "evidence": [
+      "S063",
+      "S034"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P80",
+    "rel": "INHERIT",
+    "tail": "P46",
+    "evidence": [
+      "S065",
+      "S063"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P46",
+    "rel": "CRITIQUE",
+    "tail": "P80",
+    "evidence": [
+      "S065",
+      "S063"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P40",
+    "rel": "CITE",
+    "tail": "O60",
+    "evidence": [
+      "S051"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P62",
+    "rel": "MIGRATE",
+    "tail": "I24",
+    "evidence": [
+      "S060",
+      "S062"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P63",
+    "rel": "MIGRATE",
+    "tail": "I22",
+    "evidence": [
+      "S061",
+      "S063"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P62",
+    "rel": "MIGRATE",
+    "tail": "I25",
+    "evidence": [
+      "S045",
+      "S060"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I24",
+    "rel": "CRITIQUE",
+    "tail": "C28",
+    "evidence": [
+      "S060",
+      "S062"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I23",
+    "rel": "HOST",
+    "tail": "P40",
+    "evidence": [
+      "S051",
+      "S061"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I22",
+    "rel": "HOST",
+    "tail": "P43",
+    "evidence": [
+      "S061",
+      "S063"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I22",
+    "rel": "HOST",
+    "tail": "P63",
+    "evidence": [
+      "S061"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I25",
+    "rel": "HOST",
+    "tail": "P68",
+    "evidence": [
+      "S045"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I21",
+    "rel": "HOST",
+    "tail": "P63",
+    "evidence": [
+      "S039"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I18",
+    "rel": "HOST",
+    "tail": "P60",
+    "evidence": [
+      "S056"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I19",
+    "rel": "HOST",
+    "tail": "P61",
+    "evidence": [
+      "S056"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I27",
+    "rel": "HOST",
+    "tail": "P57",
+    "evidence": [
+      "S032"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I20",
+    "rel": "HOST",
+    "tail": "I11",
+    "evidence": [
+      "S038"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I26",
+    "rel": "HOST",
+    "tail": "P22",
+    "evidence": [
+      "S023"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C62",
+    "rel": "EVOLVE",
+    "tail": "C54",
+    "evidence": [
+      "S063",
+      "S060"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C67",
+    "rel": "EVOLVE",
+    "tail": "C40",
+    "evidence": [
+      "S062",
+      "S066"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C61",
+    "rel": "EVOLVE",
+    "tail": "C74",
+    "evidence": [
+      "S059",
+      "S036"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C70",
+    "rel": "EVOLVE",
+    "tail": "C66",
+    "evidence": [
+      "S019",
+      "S054"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P72",
+    "rel": "CITE",
+    "tail": "O03",
+    "evidence": [
+      "S016"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P72",
+    "rel": "CITE",
+    "tail": "O14",
+    "evidence": [
+      "S027"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P73",
+    "rel": "CITE",
+    "tail": "O11",
+    "evidence": [
+      "S015"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P73",
+    "rel": "CITE",
+    "tail": "O13",
+    "evidence": [
+      "S018"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I06",
+    "rel": "HOST",
+    "tail": "C60",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I07",
+    "rel": "HOST",
+    "tail": "C57",
+    "evidence": [
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I08",
+    "rel": "HOST",
+    "tail": "C58",
+    "evidence": [
+      "S033"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I12",
+    "rel": "HOST",
+    "tail": "C72",
+    "evidence": [
+      "S041",
+      "S050"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I12",
+    "rel": "HOST",
+    "tail": "C59",
+    "evidence": [
+      "S040",
+      "S048"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I14",
+    "rel": "HOST",
+    "tail": "C61",
+    "evidence": [
+      "S059"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "I12",
+    "rel": "HOST",
+    "tail": "C56",
+    "evidence": [
+      "S038",
+      "S050"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C05",
+    "rel": "EVOLVE",
+    "tail": "C09",
+    "evidence": [
+      "S003",
+      "S014"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C13",
+    "rel": "EVOLVE",
+    "tail": "C18",
+    "evidence": [
+      "S014",
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C41",
+    "rel": "EVOLVE",
+    "tail": "C18",
+    "evidence": [
+      "S002",
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C18",
+    "rel": "EVOLVE",
+    "tail": "C16",
+    "evidence": [
+      "S025",
+      "S024"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C16",
+    "rel": "EVOLVE",
+    "tail": "C72",
+    "evidence": [
+      "S024",
+      "S041"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C72",
+    "rel": "EVOLVE",
+    "tail": "C28",
+    "evidence": [
+      "S041",
+      "S038"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C31",
+    "rel": "EVOLVE",
+    "tail": "C28",
+    "evidence": [
+      "S043",
+      "S038"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C29",
+    "rel": "EVOLVE",
+    "tail": "C28",
+    "evidence": [
+      "S041",
+      "S038"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C47",
+    "rel": "EVOLVE",
+    "tail": "C01",
+    "evidence": [
+      "S011",
+      "S001"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C64",
+    "rel": "EVOLVE",
+    "tail": "C48",
+    "evidence": [
+      "S001",
+      "S006"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C04",
+    "rel": "EVOLVE",
+    "tail": "C08",
+    "evidence": [
+      "S001",
+      "S006"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C08",
+    "rel": "EVOLVE",
+    "tail": "C48",
+    "evidence": [
+      "S006",
+      "S013"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C48",
+    "rel": "EVOLVE",
+    "tail": "C31",
+    "evidence": [
+      "S013",
+      "S043"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C48",
+    "rel": "EVOLVE",
+    "tail": "C21",
+    "evidence": [
+      "S013",
+      "S026"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C19",
+    "rel": "EVOLVE",
+    "tail": "C49",
+    "evidence": [
+      "S025",
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C50",
+    "rel": "EVOLVE",
+    "tail": "C49",
+    "evidence": [
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C57",
+    "rel": "EVOLVE",
+    "tail": "C73",
+    "evidence": [
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C51",
+    "rel": "EVOLVE",
+    "tail": "C57",
+    "evidence": [
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C60",
+    "rel": "EVOLVE",
+    "tail": "C58",
+    "evidence": [
+      "S025",
+      "S033"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C58",
+    "rel": "EVOLVE",
+    "tail": "C23",
+    "evidence": [
+      "S033"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C53",
+    "rel": "EVOLVE",
+    "tail": "C59",
+    "evidence": [
+      "S028",
+      "S040"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C52",
+    "rel": "EVOLVE",
+    "tail": "C56",
+    "evidence": [
+      "S036",
+      "S050"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C56",
+    "rel": "EVOLVE",
+    "tail": "C31",
+    "evidence": [
+      "S050",
+      "S043"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C36",
+    "rel": "EVOLVE",
+    "tail": "C55",
+    "evidence": [
+      "S051",
+      "S045"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C39",
+    "rel": "EVOLVE",
+    "tail": "C62",
+    "evidence": [
+      "S065",
+      "S063"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C55",
+    "rel": "EVOLVE",
+    "tail": "C54",
+    "evidence": [
+      "S045",
+      "S060"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C72",
+    "rel": "EVOLVE",
+    "tail": "C35",
+    "evidence": [
+      "S041",
+      "S050"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C64",
+    "rel": "EVOLVE",
+    "tail": "C49",
+    "evidence": [
+      "S006",
+      "S067"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "C46",
+    "rel": "EVOLVE",
+    "tail": "C45",
+    "evidence": [
+      "S022",
+      "S010"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P25",
+    "rel": "PROPOSE",
+    "tail": "C60",
+    "evidence": [
+      "S025"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P67",
+    "rel": "INHERIT",
+    "tail": "P43",
+    "evidence": [
+      "S061",
+      "S054"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P68",
+    "rel": "INHERIT",
+    "tail": "P38",
+    "evidence": [
+      "S045",
+      "S046"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P69",
+    "rel": "INHERIT",
+    "tail": "P37",
+    "evidence": [
+      "S058",
+      "S043"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P64",
+    "rel": "PROPOSE",
+    "tail": "C31",
+    "evidence": [
+      "S043",
+      "S038"
+    ],
+    "confidence": "高"
+  },
+  {
+    "head": "P65",
+    "rel": "PROPOSE",
+    "tail": "C72",
+    "evidence": [
+      "S050",
+      "S038"
+    ],
+    "confidence": "高"
+  }
+]

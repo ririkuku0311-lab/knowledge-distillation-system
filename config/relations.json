@@ -1,0 +1,13 @@
+{
+  "relation_types": [
+    {"code": "INHERIT", "name": "师承/继承", "directed": true, "desc": "思想、方法或职位上的直接继承"},
+    {"code": "PROPOSE", "name": "提出/阐释", "directed": true, "desc": "某行动者首次提出或系统阐释某概念/作品"},
+    {"code": "CITE", "name": "著录/引证", "directed": true, "desc": "文献或人物之间的引用、编纂、出版关系"},
+    {"code": "EVOLVE", "name": "演变/转化", "directed": true, "desc": "概念、技术或制度在历时上的形态转化"},
+    {"code": "CRITIQUE", "name": "批评/回应", "directed": true, "desc": "对前人概念或制度的质疑、反驳、修正"},
+    {"code": "HOST", "name": "制度承载", "directed": true, "desc": "机构或制度对人物/概念/作品的容纳与支持"},
+    {"code": "SHARE_TECH", "name": "技术同源", "directed": false, "desc": "不同领域共享同一技术原理但无直接师承"},
+    {"code": "MIGRATE", "name": "跨域迁移", "directed": true, "desc": "思想、方法、人物跨越地理或学科边界"},
+    {"code": "INTERTEXT", "name": "互文对照", "directed": false, "desc": "文本之间的平行、对话或互补关系"}
+  ]
+}
